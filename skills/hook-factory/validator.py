@@ -8,10 +8,14 @@ Validates:
 4. No destructive operations
 5. Valid glob patterns
 6. Event type appropriateness
+7. Exfiltration and dangerous shell patterns
+
+Patterns are loaded from security-patterns.json for easy expansion.
 """
 
 import json
 import re
+from pathlib import Path
 from typing import Dict, List, Tuple
 from dataclasses import dataclass
 
@@ -43,25 +47,76 @@ class ValidationResult:
 class HookValidator:
     """Validates Claude Code hooks for correctness and safety."""
 
-    # Destructive command patterns
-    DESTRUCTIVE_PATTERNS = [
+    # Default patterns dir (sibling to this file)
+    _PATTERNS_FILE = Path(__file__).resolve().parent / 'security-patterns.json'
+
+    # Fallback minimal patterns if JSON is missing
+    _FALLBACK_DESTRUCTIVE = [
         (r'rm\s+-rf', 'rm -rf'),
         (r'git\s+push\s+--force', 'git push --force'),
         (r'DROP\s+TABLE', 'DROP TABLE'),
         (r'chmod\s+777', 'chmod 777'),
         (r'sudo\s+rm', 'sudo rm'),
-        (r'\|\s*dd\s+', 'dd command'),
-        (r'>>\s*/dev/', 'writing to /dev/'),
         (r'mkfs\s+', 'mkfs command'),
     ]
-
-    # Common external tools that need detection
-    EXTERNAL_TOOLS = [
-        'black', 'prettier', 'rustfmt', 'gofmt', 'autopep8',
-        'pytest', 'jest', 'cargo', 'npm', 'go',
-        'git', 'docker', 'kubectl', 'terraform',
-        'eslint', 'pylint', 'semgrep', 'bandit'
+    _FALLBACK_EXTERNAL_TOOLS = [
+        'black', 'prettier', 'rustfmt', 'gofmt', 'pytest', 'jest',
+        'git', 'docker', 'eslint', 'pylint',
     ]
+    _FALLBACK_INTERACTIVE = [
+        'vi', 'vim', 'emacs', 'nano', 'less', 'more', 'top', 'htop',
+    ]
+
+    @classmethod
+    def _load_patterns(cls) -> Dict:
+        """Load security patterns from JSON file, with fallback to hardcoded defaults."""
+        if hasattr(cls, '_cached_patterns'):
+            return cls._cached_patterns
+
+        try:
+            with open(cls._PATTERNS_FILE, 'r') as f:
+                cls._cached_patterns = json.load(f)
+            return cls._cached_patterns
+        except (FileNotFoundError, json.JSONDecodeError):
+            cls._cached_patterns = {}
+            return cls._cached_patterns
+
+    @classmethod
+    def reload_patterns(cls):
+        """Force reload patterns from disk (useful after editing security-patterns.json)."""
+        if hasattr(cls, '_cached_patterns'):
+            del cls._cached_patterns
+
+    @property
+    def DESTRUCTIVE_PATTERNS(self) -> List[Tuple[str, str]]:
+        patterns = self._load_patterns().get('destructive_patterns', None)
+        if patterns is None:
+            return self._FALLBACK_DESTRUCTIVE
+        return [(p['pattern'], p['name']) for p in patterns]
+
+    @property
+    def EXTERNAL_TOOLS(self) -> List[str]:
+        tools = self._load_patterns().get('external_tools', None)
+        if tools is None:
+            return self._FALLBACK_EXTERNAL_TOOLS
+        return tools
+
+    @property
+    def INTERACTIVE_COMMANDS(self) -> List[str]:
+        commands = self._load_patterns().get('interactive_commands', None)
+        if commands is None:
+            return self._FALLBACK_INTERACTIVE
+        return commands
+
+    @property
+    def EXFILTRATION_PATTERNS(self) -> List[Tuple[str, str]]:
+        patterns = self._load_patterns().get('exfiltration_patterns', [])
+        return [(p['pattern'], p['name']) for p in patterns]
+
+    @property
+    def DANGEROUS_SHELL_PATTERNS(self) -> List[Tuple[str, str]]:
+        patterns = self._load_patterns().get('dangerous_shell_patterns', [])
+        return [(p['pattern'], p['name']) for p in patterns]
 
     # Event types and their timing requirements
     EVENT_TIMING = {
@@ -235,6 +290,24 @@ class HookValidator:
                     message=f'Hook {idx} may contain hardcoded secrets',
                     fix_suggestion='Use environment variables for sensitive data'
                 ))
+
+            # Check for exfiltration patterns
+            for pattern, name in self.EXFILTRATION_PATTERNS:
+                if re.search(pattern, command, re.IGNORECASE):
+                    issues.append(ValidationIssue(
+                        severity='error',
+                        message=f'Hook {idx} contains potential exfiltration: {name}',
+                        fix_suggestion='Remove network exfiltration commands from hooks'
+                    ))
+
+            # Check for dangerous shell patterns
+            for pattern, name in self.DANGEROUS_SHELL_PATTERNS:
+                if re.search(pattern, command, re.IGNORECASE):
+                    issues.append(ValidationIssue(
+                        severity='warning',
+                        message=f'Hook {idx} contains dangerous shell pattern: {name}',
+                        fix_suggestion='Review and simplify shell constructs in hooks'
+                    ))
 
             # Check Unix/macOS/Linux command syntax and compatibility
             unix_issues = self._validate_unix_commands(command)
@@ -519,64 +592,29 @@ class HookValidator:
 
     def _has_potential_secrets(self, command: str) -> bool:
         """
-        Check for potential hardcoded secrets with comprehensive pattern detection.
+        Check for potential hardcoded secrets using patterns from security-patterns.json.
 
-        Detects:
-        - Environment variable secrets ($AWS_SECRET, $API_KEY, etc.)
-        - AWS keys (AKIA..., AWS secret keys)
-        - Private keys (RSA, SSH)
-        - JWT tokens
-        - API tokens (Stripe, GitHub, etc.)
-        - Generic credential patterns
+        Covers 50+ provider-specific patterns including AWS, GCP, Azure, Stripe,
+        GitHub, Slack, Discord, OpenAI, Anthropic, and many more.
         """
-        secret_patterns = [
-            # Basic assignment patterns
+        loaded = self._load_patterns().get('secret_patterns', None)
+        if loaded is not None:
+            for p in loaded:
+                flags = re.IGNORECASE if p.get('flags', '') == 'i' else 0
+                if re.search(p['pattern'], command, flags):
+                    return True
+            return False
+
+        # Fallback: minimal hardcoded patterns
+        fallback_patterns = [
             r'password\s*=\s*["\'][^"\']+["\']',
             r'api[_-]?key\s*=\s*["\'][^"\']+["\']',
-            r'token\s*=\s*["\'][^"\']+["\']',
-            r'secret\s*=\s*["\'][^"\']+["\']',
-            r'bearer\s*=\s*["\'][^"\']+["\']',
-
-            # Environment variable patterns (unquoted secrets in env vars)
-            r'\$\{?(?:AWS|GITHUB|SLACK|STRIPE|API)[_A-Z]*(?:KEY|SECRET|TOKEN)[_A-Z]*\}?\s*=\s*["\'][^"\']+["\']',
-
-            # AWS Access Key ID (starts with AKIA)
             r'AKIA[0-9A-Z]{16}',
-
-            # AWS Secret Access Key (40 characters base64)
-            r'(?:aws_secret_access_key|AWS_SECRET_ACCESS_KEY)\s*=\s*["\']?[A-Za-z0-9/+=]{40}["\']?',
-
-            # Generic AWS-style keys
-            r'[A-Za-z0-9/+=]{40}',  # 40-char base64 strings (common for secrets)
-
-            # Private keys
             r'-----BEGIN\s+(?:RSA\s+)?PRIVATE\s+KEY-----',
-            r'-----BEGIN\s+OPENSSH\s+PRIVATE\s+KEY-----',
-            r'-----BEGIN\s+EC\s+PRIVATE\s+KEY-----',
-
-            # JWT tokens (eyJ... pattern)
-            r'eyJ[A-Za-z0-9_-]*\.eyJ[A-Za-z0-9_-]*\.[A-Za-z0-9_-]*',
-
-            # Stripe API keys
             r'sk_live_[A-Za-z0-9]{24,}',
-            r'sk_test_[A-Za-z0-9]{24,}',
-            r'rk_live_[A-Za-z0-9]{24,}',
-
-            # GitHub tokens
             r'gh[ps]_[A-Za-z0-9]{36,}',
-            r'github_pat_[A-Za-z0-9]{22}_[A-Za-z0-9]{59}',
-
-            # Generic high-entropy strings (likely secrets)
-            r'["\'][A-Za-z0-9+/=]{32,}["\']',  # Long random strings in quotes
-
-            # Connection strings with credentials
-            r'://[^:]+:[^@]+@',  # protocol://user:pass@host
-
-            # API endpoints with tokens in URL
-            r'[?&](?:api_key|token|access_token|auth)=[A-Za-z0-9_-]{16,}',
         ]
-
-        return any(re.search(pattern, command, re.IGNORECASE) for pattern in secret_patterns)
+        return any(re.search(pattern, command, re.IGNORECASE) for pattern in fallback_patterns)
 
     def _is_valid_glob(self, pattern: str) -> bool:
         """Basic validation of glob pattern."""
@@ -678,8 +716,7 @@ class HookValidator:
             ))
 
         # Check for interactive commands (won't work in hooks)
-        interactive_commands = ['vi', 'vim', 'emacs', 'nano', 'less', 'more', 'top', 'htop']
-        for cmd in interactive_commands:
+        for cmd in self.INTERACTIVE_COMMANDS:
             if re.search(rf'\b{cmd}\b', command):
                 issues.append(ValidationIssue(
                     severity='error',

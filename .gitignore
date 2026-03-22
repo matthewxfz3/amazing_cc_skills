@@ -1,0 +1,127 @@
+# =============================================================================
+# amazing_cc_skills .gitignore
+# =============================================================================
+
+# === Credentials & Secrets (NEVER upload) ===
+.env
+.env.*
+.env.local
+.env.production
+.env.staging
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*credentials*.json
+*service-account*.json
+*secret*key*
+*.gpg
+*.asc
+
+# === API Keys & Tokens ===
+# Files that commonly contain API keys
+.anthropic
+.openai
+.claude_key
+token.txt
+auth.json
+oauth*.json
+
+# === Generated Output (rebuild from source) ===
+generated-hooks/
+generated-commands/
+generated-skills/
+generated-agents/
+audit-logs/
+
+# === Shannon Pentesting Artifacts ===
+# Shannon stores repos, configs with creds, and audit logs
+shannon/
+skills/shannon/repos/
+skills/shannon/configs/
+skills/shannon/audit-logs/
+skills/shannon/credentials/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.whl
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.pyright/
+venv/
+.venv/
+env/
+
+# === Node.js ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# === Docker ===
+docker-compose.override.yml
+.docker/
+
+# === OS Files ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*.swo
+*~
+
+# === Editors & IDEs ===
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.settings/
+
+# === Claude Code Local State ===
+.claude/settings.local.json
+.claude/todos/
+.claude/statsig/
+.claude/memory/
+
+# === Temp & Logs ===
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+tmp/
+temp/
+logs/
+
+# === Archives (avoid accidentally committing large files) ===
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z

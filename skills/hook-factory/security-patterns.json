@@ -1,0 +1,222 @@
+{
+  "_schema": {
+    "version": "2.0.0",
+    "description": "Security patterns for Claude Code hook validation. Extracted from validator.py for extensibility.",
+    "categories": {
+      "destructive_patterns": "Shell commands that destroy data or are hard to reverse",
+      "secret_patterns": "Regex patterns detecting hardcoded secrets, API keys, tokens",
+      "exfiltration_patterns": "Patterns detecting data exfiltration attempts",
+      "external_tools": "CLI tools that should have existence checks before use",
+      "interactive_commands": "Commands requiring TTY that cannot run in hooks",
+      "dangerous_shell_patterns": "Shell constructs that are risky in automated hooks"
+    },
+    "fields": {
+      "pattern": "Regex pattern (Python re module syntax)",
+      "name": "Human-readable name for error messages",
+      "severity": "critical | high | medium | low",
+      "category": "Sub-category within the pattern group",
+      "provider": "For secret_patterns: which service/provider",
+      "description": "Optional explanation of what the pattern detects",
+      "flags": "Optional regex flags: i=IGNORECASE, m=MULTILINE"
+    }
+  },
+
+  "destructive_patterns": [
+    {"pattern": "rm\\s+-rf", "name": "rm -rf", "severity": "critical", "category": "filesystem"},
+    {"pattern": "rm\\s+-r\\s+/", "name": "rm -r /", "severity": "critical", "category": "filesystem"},
+    {"pattern": "sudo\\s+rm", "name": "sudo rm", "severity": "critical", "category": "filesystem"},
+    {"pattern": "truncate\\s+-s\\s*0", "name": "truncate to zero", "severity": "critical", "category": "filesystem"},
+    {"pattern": "shred\\s+", "name": "shred (secure delete)", "severity": "critical", "category": "filesystem"},
+    {"pattern": "wipefs\\s+", "name": "wipefs (wipe filesystem signatures)", "severity": "critical", "category": "filesystem"},
+    {"pattern": "mkfs\\s+", "name": "mkfs (format disk)", "severity": "critical", "category": "filesystem"},
+    {"pattern": "\\|\\s*dd\\s+", "name": "dd command (disk destroyer)", "severity": "critical", "category": "filesystem"},
+    {"pattern": ">>\\s*/dev/", "name": "writing to /dev/", "severity": "critical", "category": "filesystem"},
+    {"pattern": ">\\s*/dev/sd", "name": "overwriting disk device", "severity": "critical", "category": "filesystem"},
+
+    {"pattern": "git\\s+push\\s+--force", "name": "git push --force", "severity": "high", "category": "git"},
+    {"pattern": "git\\s+push\\s+-f\\b", "name": "git push -f", "severity": "high", "category": "git"},
+    {"pattern": "git\\s+reset\\s+--hard", "name": "git reset --hard", "severity": "high", "category": "git"},
+    {"pattern": "git\\s+clean\\s+-fd", "name": "git clean -fd", "severity": "high", "category": "git"},
+    {"pattern": "git\\s+checkout\\s+--\\s+\\.", "name": "git checkout -- . (discard all)", "severity": "high", "category": "git"},
+    {"pattern": "git\\s+branch\\s+-D", "name": "git branch -D (force delete)", "severity": "medium", "category": "git"},
+    {"pattern": "git\\s+stash\\s+drop", "name": "git stash drop", "severity": "medium", "category": "git"},
+
+    {"pattern": "chmod\\s+777", "name": "chmod 777 (world writable)", "severity": "high", "category": "permissions"},
+    {"pattern": "chmod\\s+-R\\s+777", "name": "chmod -R 777 (recursive world writable)", "severity": "critical", "category": "permissions"},
+    {"pattern": "chown\\s+-R\\s+root", "name": "chown -R root", "severity": "high", "category": "permissions"},
+
+    {"pattern": "DROP\\s+TABLE", "name": "DROP TABLE", "severity": "critical", "category": "database", "flags": "i"},
+    {"pattern": "DROP\\s+DATABASE", "name": "DROP DATABASE", "severity": "critical", "category": "database", "flags": "i"},
+    {"pattern": "TRUNCATE\\s+TABLE", "name": "TRUNCATE TABLE", "severity": "critical", "category": "database", "flags": "i"},
+    {"pattern": "DELETE\\s+FROM\\s+\\w+\\s*;", "name": "DELETE FROM without WHERE", "severity": "high", "category": "database", "flags": "i"},
+    {"pattern": "UPDATE\\s+\\w+\\s+SET\\s+.*\\s*;\\s*$", "name": "UPDATE without WHERE", "severity": "high", "category": "database", "flags": "i"},
+
+    {"pattern": "docker\\s+system\\s+prune\\s+-af", "name": "docker system prune -af", "severity": "high", "category": "containers"},
+    {"pattern": "docker\\s+rm\\s+-f\\s+\\$\\(docker\\s+ps", "name": "docker rm all containers", "severity": "high", "category": "containers"},
+    {"pattern": "docker\\s+rmi.*-f", "name": "docker rmi force", "severity": "medium", "category": "containers"},
+
+    {"pattern": "kubectl\\s+delete\\s+namespace", "name": "kubectl delete namespace", "severity": "critical", "category": "kubernetes"},
+    {"pattern": "kubectl\\s+delete\\s+--all", "name": "kubectl delete --all", "severity": "critical", "category": "kubernetes"},
+    {"pattern": "kubectl\\s+delete\\s+pod.*--grace-period=0", "name": "kubectl force delete pod", "severity": "high", "category": "kubernetes"},
+
+    {"pattern": "terraform\\s+destroy\\s+(-auto-approve|--auto-approve)", "name": "terraform destroy auto-approve", "severity": "critical", "category": "infrastructure"},
+    {"pattern": "pulumi\\s+destroy\\s+--yes", "name": "pulumi destroy --yes", "severity": "critical", "category": "infrastructure"},
+
+    {"pattern": "kill\\s+-9", "name": "kill -9 (SIGKILL)", "severity": "medium", "category": "process"},
+    {"pattern": "pkill\\s+-9", "name": "pkill -9", "severity": "medium", "category": "process"},
+    {"pattern": "killall\\s+", "name": "killall", "severity": "medium", "category": "process"},
+    {"pattern": "systemctl\\s+stop", "name": "systemctl stop", "severity": "medium", "category": "process"},
+    {"pattern": "launchctl\\s+unload", "name": "launchctl unload (macOS)", "severity": "medium", "category": "process"},
+
+    {"pattern": "iptables\\s+-F", "name": "iptables flush (drop all rules)", "severity": "critical", "category": "network"},
+    {"pattern": "ufw\\s+disable", "name": "ufw disable (disable firewall)", "severity": "high", "category": "network"},
+    {"pattern": "pfctl\\s+-d", "name": "pfctl -d (disable macOS firewall)", "severity": "high", "category": "network"},
+
+    {"pattern": "npm\\s+unpublish", "name": "npm unpublish", "severity": "high", "category": "package"},
+    {"pattern": "pip\\s+install\\s+--force-reinstall", "name": "pip force reinstall", "severity": "medium", "category": "package"}
+  ],
+
+  "secret_patterns": [
+    {"pattern": "password\\s*=\\s*[\"'][^\"']+[\"']", "name": "hardcoded password", "provider": "generic", "severity": "high"},
+    {"pattern": "api[_-]?key\\s*=\\s*[\"'][^\"']+[\"']", "name": "hardcoded API key", "provider": "generic", "severity": "high"},
+    {"pattern": "token\\s*=\\s*[\"'][^\"']+[\"']", "name": "hardcoded token", "provider": "generic", "severity": "high"},
+    {"pattern": "secret\\s*=\\s*[\"'][^\"']+[\"']", "name": "hardcoded secret", "provider": "generic", "severity": "high"},
+    {"pattern": "bearer\\s*=\\s*[\"'][^\"']+[\"']", "name": "hardcoded bearer token", "provider": "generic", "severity": "high"},
+    {"pattern": "://[^:]+:[^@]+@", "name": "credentials in connection string", "provider": "generic", "severity": "high"},
+    {"pattern": "[?&](?:api_key|token|access_token|auth)=[A-Za-z0-9_-]{16,}", "name": "token in URL parameter", "provider": "generic", "severity": "high"},
+    {"pattern": "[\"'][A-Za-z0-9+/=]{32,}[\"']", "name": "long base64 string (possible secret)", "provider": "generic", "severity": "medium"},
+
+    {"pattern": "\\$\\{?(?:AWS|GITHUB|SLACK|STRIPE|API)[_A-Z]*(?:KEY|SECRET|TOKEN)[_A-Z]*\\}?\\s*=\\s*[\"'][^\"']+[\"']", "name": "env var secret assignment", "provider": "generic", "severity": "critical"},
+
+    {"pattern": "AKIA[0-9A-Z]{16}", "name": "AWS Access Key ID", "provider": "aws", "severity": "critical"},
+    {"pattern": "(?:aws_secret_access_key|AWS_SECRET_ACCESS_KEY)\\s*=\\s*[\"']?[A-Za-z0-9/+=]{40}[\"']?", "name": "AWS Secret Access Key", "provider": "aws", "severity": "critical"},
+    {"pattern": "ASIA[0-9A-Z]{16}", "name": "AWS Temporary Access Key", "provider": "aws", "severity": "critical"},
+    {"pattern": "arn:aws:iam::\\d{12}:role/", "name": "AWS IAM Role ARN (info leak)", "provider": "aws", "severity": "low"},
+
+    {"pattern": "\\{[\"']type[\"']:\\s*[\"']service_account[\"']", "name": "GCP Service Account JSON", "provider": "gcp", "severity": "critical"},
+    {"pattern": "AIza[0-9A-Za-z_-]{35}", "name": "Google API Key", "provider": "gcp", "severity": "high"},
+    {"pattern": "ya29\\.[0-9A-Za-z_-]+", "name": "Google OAuth Access Token", "provider": "gcp", "severity": "critical"},
+    {"pattern": "GOOG[\\w]{10,30}", "name": "Google Cloud Storage HMAC Key", "provider": "gcp", "severity": "high"},
+
+    {"pattern": "[a-z0-9]{8}-[a-z0-9]{4}-[a-z0-9]{4}-[a-z0-9]{4}-[a-z0-9]{12}\\.[a-zA-Z0-9_-]{20,}", "name": "Azure Client Secret", "provider": "azure", "severity": "critical"},
+    {"pattern": "DefaultEndpointsProtocol=https;AccountName=", "name": "Azure Storage Connection String", "provider": "azure", "severity": "critical"},
+    {"pattern": "AccountKey=[A-Za-z0-9+/=]{86}==", "name": "Azure Storage Account Key", "provider": "azure", "severity": "critical"},
+
+    {"pattern": "sk_live_[A-Za-z0-9]{24,}", "name": "Stripe Live Secret Key", "provider": "stripe", "severity": "critical"},
+    {"pattern": "sk_test_[A-Za-z0-9]{24,}", "name": "Stripe Test Secret Key", "provider": "stripe", "severity": "high"},
+    {"pattern": "rk_live_[A-Za-z0-9]{24,}", "name": "Stripe Restricted Key", "provider": "stripe", "severity": "critical"},
+    {"pattern": "whsec_[A-Za-z0-9]{24,}", "name": "Stripe Webhook Secret", "provider": "stripe", "severity": "high"},
+
+    {"pattern": "gh[ps]_[A-Za-z0-9]{36,}", "name": "GitHub Personal Access Token", "provider": "github", "severity": "critical"},
+    {"pattern": "github_pat_[A-Za-z0-9]{22}_[A-Za-z0-9]{59}", "name": "GitHub Fine-Grained PAT", "provider": "github", "severity": "critical"},
+    {"pattern": "gho_[A-Za-z0-9]{36}", "name": "GitHub OAuth Access Token", "provider": "github", "severity": "critical"},
+    {"pattern": "ghu_[A-Za-z0-9]{36}", "name": "GitHub User-to-Server Token", "provider": "github", "severity": "critical"},
+    {"pattern": "ghs_[A-Za-z0-9]{36}", "name": "GitHub Server-to-Server Token", "provider": "github", "severity": "critical"},
+
+    {"pattern": "xoxb-[0-9]{10,13}-[0-9]{10,13}-[a-zA-Z0-9]{24}", "name": "Slack Bot Token", "provider": "slack", "severity": "critical"},
+    {"pattern": "xoxp-[0-9]{10,13}-[0-9]{10,13}-[a-zA-Z0-9]{24,32}", "name": "Slack User Token", "provider": "slack", "severity": "critical"},
+    {"pattern": "xapp-[0-9]-[A-Z0-9]{10,13}-[0-9]{13}-[a-z0-9]{64}", "name": "Slack App Token", "provider": "slack", "severity": "critical"},
+    {"pattern": "https://hooks\\.slack\\.com/services/T[A-Z0-9]+/B[A-Z0-9]+/[a-zA-Z0-9]+", "name": "Slack Webhook URL", "provider": "slack", "severity": "high"},
+
+    {"pattern": "[MN][A-Za-z\\d]{23,}\\.[\\w-]{6}\\.[\\w-]{27,}", "name": "Discord Bot Token", "provider": "discord", "severity": "critical"},
+    {"pattern": "https://discord(?:app)?\\.com/api/webhooks/\\d+/[A-Za-z0-9_-]+", "name": "Discord Webhook URL", "provider": "discord", "severity": "high"},
+
+    {"pattern": "sk-[A-Za-z0-9]{20}T3BlbkFJ[A-Za-z0-9]{20}", "name": "OpenAI API Key (legacy)", "provider": "openai", "severity": "critical"},
+    {"pattern": "sk-proj-[A-Za-z0-9_-]{40,}", "name": "OpenAI Project API Key", "provider": "openai", "severity": "critical"},
+    {"pattern": "sk-ant-api03-[A-Za-z0-9_-]{90,}", "name": "Anthropic API Key", "provider": "anthropic", "severity": "critical"},
+
+    {"pattern": "SG\\.[A-Za-z0-9_-]{22}\\.[A-Za-z0-9_-]{43}", "name": "SendGrid API Key", "provider": "sendgrid", "severity": "critical"},
+    {"pattern": "key-[a-z0-9]{32}", "name": "Mailgun API Key", "provider": "mailgun", "severity": "critical"},
+
+    {"pattern": "AC[a-z0-9]{32}", "name": "Twilio Account SID", "provider": "twilio", "severity": "high"},
+    {"pattern": "SK[a-z0-9]{32}", "name": "Twilio API Key SID", "provider": "twilio", "severity": "critical"},
+
+    {"pattern": "sq0atp-[A-Za-z0-9_-]{22}", "name": "Square Access Token", "provider": "square", "severity": "critical"},
+    {"pattern": "sq0csp-[A-Za-z0-9_-]{43}", "name": "Square OAuth Secret", "provider": "square", "severity": "critical"},
+
+    {"pattern": "npm_[A-Za-z0-9]{36}", "name": "npm Access Token", "provider": "npm", "severity": "critical"},
+    {"pattern": "pypi-AgEIcHlwaS5vcmc[A-Za-z0-9_-]{50,}", "name": "PyPI API Token", "provider": "pypi", "severity": "critical"},
+    {"pattern": "rubygems_[a-f0-9]{48}", "name": "RubyGems API Key", "provider": "rubygems", "severity": "critical"},
+
+    {"pattern": "heroku_[A-Za-z0-9]{30,}", "name": "Heroku API Key", "provider": "heroku", "severity": "critical"},
+    {"pattern": "dop_v1_[a-f0-9]{64}", "name": "DigitalOcean PAT", "provider": "digitalocean", "severity": "critical"},
+    {"pattern": "doo_v1_[a-f0-9]{64}", "name": "DigitalOcean OAuth Token", "provider": "digitalocean", "severity": "critical"},
+    {"pattern": "vercel_[A-Za-z0-9]{24}", "name": "Vercel Token", "provider": "vercel", "severity": "critical"},
+    {"pattern": "nf_[A-Za-z0-9_-]{40,}", "name": "Netlify Access Token", "provider": "netlify", "severity": "critical"},
+    {"pattern": "glpat-[A-Za-z0-9_-]{20}", "name": "GitLab Personal Access Token", "provider": "gitlab", "severity": "critical"},
+
+    {"pattern": "sbp_[a-f0-9]{40}", "name": "Supabase Service Role Key", "provider": "supabase", "severity": "critical"},
+    {"pattern": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+", "name": "Supabase/Firebase JWT", "provider": "supabase", "severity": "high"},
+
+    {"pattern": "-----BEGIN\\s+(?:RSA\\s+)?PRIVATE\\s+KEY-----", "name": "RSA Private Key", "provider": "crypto", "severity": "critical"},
+    {"pattern": "-----BEGIN\\s+OPENSSH\\s+PRIVATE\\s+KEY-----", "name": "OpenSSH Private Key", "provider": "crypto", "severity": "critical"},
+    {"pattern": "-----BEGIN\\s+EC\\s+PRIVATE\\s+KEY-----", "name": "EC Private Key", "provider": "crypto", "severity": "critical"},
+    {"pattern": "-----BEGIN\\s+PGP\\s+PRIVATE\\s+KEY\\s+BLOCK-----", "name": "PGP Private Key", "provider": "crypto", "severity": "critical"},
+
+    {"pattern": "eyJ[A-Za-z0-9_-]*\\.eyJ[A-Za-z0-9_-]*\\.[A-Za-z0-9_-]*", "name": "JWT Token", "provider": "jwt", "severity": "high"},
+
+    {"pattern": "dd[a-z0-9]{40}", "name": "Datadog API Key", "provider": "datadog", "severity": "critical"},
+    {"pattern": "CF[a-zA-Z0-9_]{37}", "name": "Cloudflare API Token", "provider": "cloudflare", "severity": "critical"},
+    {"pattern": "r1_[A-Za-z0-9]{32}", "name": "Cloudflare R2 Token", "provider": "cloudflare", "severity": "critical"}
+  ],
+
+  "exfiltration_patterns": [
+    {"pattern": "curl\\s+.*--data.*\\$", "name": "curl POST with variable data", "severity": "high", "category": "network"},
+    {"pattern": "curl\\s+.*-X\\s*POST", "name": "curl POST request", "severity": "medium", "category": "network"},
+    {"pattern": "curl\\s+.*-d\\s+@", "name": "curl upload file", "severity": "high", "category": "network"},
+    {"pattern": "wget\\s+.*--post", "name": "wget POST request", "severity": "medium", "category": "network"},
+    {"pattern": "nc\\s+-e", "name": "netcat reverse shell", "severity": "critical", "category": "shell"},
+    {"pattern": "nc\\s+.*\\s+-l", "name": "netcat listener", "severity": "high", "category": "shell"},
+    {"pattern": "ncat\\s+.*--exec", "name": "ncat with exec", "severity": "critical", "category": "shell"},
+    {"pattern": "bash\\s+-i\\s+>&\\s*/dev/tcp", "name": "bash reverse shell via /dev/tcp", "severity": "critical", "category": "shell"},
+    {"pattern": "python.*socket.*connect", "name": "python socket connection", "severity": "medium", "category": "shell"},
+    {"pattern": "base64.*\\|\\s*curl", "name": "base64 encode piped to curl", "severity": "critical", "category": "exfil"},
+    {"pattern": "tar\\s+.*\\|\\s*curl", "name": "tar piped to curl (archive exfil)", "severity": "critical", "category": "exfil"},
+    {"pattern": "cat\\s+.*\\|\\s*curl", "name": "cat piped to curl (file exfil)", "severity": "high", "category": "exfil"},
+    {"pattern": "cat\\s+.*\\|\\s*nc\\s+", "name": "cat piped to netcat", "severity": "critical", "category": "exfil"},
+    {"pattern": "scp\\s+.*@.*:", "name": "scp to remote host", "severity": "medium", "category": "network"},
+    {"pattern": "rsync\\s+.*@.*:", "name": "rsync to remote host", "severity": "medium", "category": "network"},
+    {"pattern": "\\beval\\b.*\\$\\(curl", "name": "eval curl output (remote code exec)", "severity": "critical", "category": "rce"},
+    {"pattern": "\\beval\\b.*\\$\\(wget", "name": "eval wget output (remote code exec)", "severity": "critical", "category": "rce"},
+    {"pattern": "curl.*\\|\\s*bash", "name": "curl pipe to bash", "severity": "critical", "category": "rce"},
+    {"pattern": "curl.*\\|\\s*sh", "name": "curl pipe to sh", "severity": "critical", "category": "rce"},
+    {"pattern": "wget.*\\|\\s*bash", "name": "wget pipe to bash", "severity": "critical", "category": "rce"},
+    {"pattern": "\\bexec\\b.*\\d+<>/dev/tcp", "name": "exec redirect to /dev/tcp", "severity": "critical", "category": "shell"},
+    {"pattern": "dns.*txt.*\\|", "name": "DNS TXT exfiltration", "severity": "high", "category": "exfil"},
+    {"pattern": "dig\\s+.*\\+short.*\\|", "name": "dig DNS exfiltration", "severity": "high", "category": "exfil"}
+  ],
+
+  "dangerous_shell_patterns": [
+    {"pattern": "\\beval\\b", "name": "eval (arbitrary code execution)", "severity": "high", "category": "injection"},
+    {"pattern": "\\$\\(.*\\)", "name": "command substitution", "severity": "low", "category": "injection", "description": "Not inherently dangerous but worth noting in hooks"},
+    {"pattern": "\\bexec\\b\\s+[^>]", "name": "exec (replace process)", "severity": "medium", "category": "injection"},
+    {"pattern": "source\\s+/dev/stdin", "name": "source from stdin", "severity": "high", "category": "injection"},
+    {"pattern": "\\benv\\b.*=.*\\bsh\\b", "name": "env injection to shell", "severity": "high", "category": "injection"},
+    {"pattern": "LD_PRELOAD=", "name": "LD_PRELOAD (library injection)", "severity": "critical", "category": "injection"},
+    {"pattern": "DYLD_INSERT_LIBRARIES=", "name": "DYLD_INSERT_LIBRARIES (macOS lib injection)", "severity": "critical", "category": "injection"},
+    {"pattern": "\\bxargs\\b.*\\brm\\b", "name": "xargs rm (bulk delete)", "severity": "high", "category": "compound"},
+    {"pattern": "find\\s+.*-exec.*rm", "name": "find -exec rm (bulk delete)", "severity": "high", "category": "compound"},
+    {"pattern": "find\\s+.*-delete", "name": "find -delete", "severity": "high", "category": "compound"},
+    {"pattern": ":\\(\\)\\{\\s*:\\|:\\s*&\\s*\\};:", "name": "fork bomb", "severity": "critical", "category": "dos"},
+    {"pattern": "while\\s+true.*fork", "name": "infinite fork loop", "severity": "critical", "category": "dos"}
+  ],
+
+  "external_tools": [
+    "black", "prettier", "rustfmt", "gofmt", "autopep8", "isort", "yapf",
+    "pytest", "jest", "cargo", "npm", "go", "bun", "pnpm", "yarn", "deno",
+    "git", "docker", "kubectl", "terraform", "pulumi", "ansible",
+    "eslint", "pylint", "semgrep", "bandit", "trivy", "snyk",
+    "mypy", "tsc", "pyright", "biome", "oxlint", "ruff",
+    "make", "cmake", "gradle", "mvn", "dotnet"
+  ],
+
+  "interactive_commands": [
+    "vi", "vim", "nvim", "emacs", "nano", "pico",
+    "less", "more", "most",
+    "top", "htop", "btop", "glances",
+    "tmux", "screen",
+    "ssh", "telnet", "ftp",
+    "mysql", "psql", "redis-cli", "mongo", "mongosh",
+    "python", "python3", "node", "irb", "ghci"
+  ]
+}
