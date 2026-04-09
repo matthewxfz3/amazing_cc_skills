@@ -33,6 +33,7 @@ CATEGORY_WEIGHTS = {
     "6-convert": 1.1,
     "7-retain": 1.0,
     "8-power-tools": 1.1,
+    "9-git-testing": 1.3,
 }
 
 TIER_THRESHOLDS = [

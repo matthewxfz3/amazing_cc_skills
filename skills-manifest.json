@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "last_updated": "2026-03-21T23:58:53.168305+00:00",
+  "last_updated": "2026-04-09T17:52:41.311675+00:00",
   "repo": "https://github.com/matthewxfz3/amazing_cc_skills",
   "categories": {
     "1-validate": {
@@ -24,6 +24,7 @@
         "executing-plans",
         "frontend-design",
         "design-consultation",
+        "impeccable",
         "plan-eng-review",
         "plan-design-review",
         "investigate",
@@ -138,7 +139,21 @@
         "notebooklm",
         "valyu-best-practices",
         "freeze",
-        "unfreeze"
+        "unfreeze",
+        "phone-notify"
+      ]
+    },
+    "9-git-testing": {
+      "label": "Git & Testing",
+      "phase": 9,
+      "question": "How do I test and manage code quality?",
+      "skills": [
+        "git-workflow",
+        "playwright-e2e",
+        "jest-vitest",
+        "playwright-mcp-setup",
+        "appium-mobile",
+        "k6-load-testing"
       ]
     }
   },
@@ -151,9 +166,9 @@
       "discussions",
       "contributors"
     ],
-    "last_ranked": "2026-03-22T00:37:45.794083+00:00",
+    "last_ranked": "2026-04-09T17:53:02.951571+00:00",
     "repo_signals": {
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "open_issues": 0,
       "contributors": 1,
@@ -167,12 +182,12 @@
         "6-convert"
       ],
       "checksum": "e663f0ebe256a9864366f42752c127db",
-      "last_updated": "2026-03-21T23:20:12.854150+00:00",
+      "last_updated": "2026-03-22T00:45:41.680821+00:00",
       "file_count": 4,
       "size_bytes": 29298,
       "description": "When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions \"A/B...",
       "ranking": {
-        "score": 21.2,
+        "score": 24.1,
         "tier": "C"
       }
     },
@@ -182,12 +197,12 @@
         "5-acquire"
       ],
       "checksum": "9a7094558a04c6f549bd71f78565cd18",
-      "last_updated": "2026-03-21T23:20:12.856013+00:00",
+      "last_updated": "2026-03-22T00:45:41.681477+00:00",
       "file_count": 4,
       "size_bytes": 51069,
       "description": "When the user wants to generate, iterate, or scale ad creative \u2014 headlines, descriptions, primary text, or full ad...",
       "ranking": {
-        "score": 21.2,
+        "score": 24.1,
         "tier": "C"
       }
     },
@@ -197,12 +212,12 @@
         "8-power-tools"
       ],
       "checksum": "7a275bfdf83b5ebd1ca246cbe4517c07",
-      "last_updated": "2026-03-21T23:20:12.858408+00:00",
+      "last_updated": "2026-03-22T00:45:41.682198+00:00",
       "file_count": 6,
       "size_bytes": 35846,
       "description": "Claude Code agent generation system that creates custom agents and sub-agents with enhanced YAML frontmatter, tool...",
       "ranking": {
-        "score": 21.3,
+        "score": 24.7,
         "tier": "C"
       }
     },
@@ -212,13 +227,13 @@
         "4-get-found"
       ],
       "checksum": "560001b82083976ba150b30c21a7eec3",
-      "last_updated": "2026-03-21T23:20:12.860726+00:00",
+      "last_updated": "2026-03-22T00:45:41.682553+00:00",
       "file_count": 4,
       "size_bytes": 44527,
       "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers....",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.9,
+        "tier": "C"
       }
     },
     "analytics-tracking": {
@@ -227,12 +242,27 @@
         "6-convert"
       ],
       "checksum": "925bcc6c9542b1dd9854605d4979bb6a",
-      "last_updated": "2026-03-21T23:20:12.863346+00:00",
+      "last_updated": "2026-03-22T00:45:41.682985+00:00",
       "file_count": 5,
       "size_bytes": 37307,
       "description": "When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions...",
       "ranking": {
-        "score": 21.2,
+        "score": 24.4,
+        "tier": "C"
+      }
+    },
+    "appium-mobile": {
+      "category": "9-git-testing",
+      "phases": [
+        "9-git-testing"
+      ],
+      "checksum": "1e92a752eae5064062f698bc15e21f69",
+      "last_updated": "2026-04-01T18:41:40.737799+00:00",
+      "file_count": 1,
+      "size_bytes": 10117,
+      "description": "Test iOS and Android apps using Appium MCP. Use when you need to automate mobile app testing, write tests using natural...",
+      "ranking": {
+        "score": 27.2,
         "tier": "C"
       }
     },
@@ -242,12 +272,12 @@
         "3-ship"
       ],
       "checksum": "119114ef781bc59d3986db80f0fafc89",
-      "last_updated": "2026-03-21T23:20:12.864190+00:00",
+      "last_updated": "2026-03-22T00:45:41.683489+00:00",
       "file_count": 2,
       "size_bytes": 32052,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.5,
         "tier": "C"
       }
     },
@@ -257,12 +287,12 @@
         "1-validate"
       ],
       "checksum": "6004094dc4915f4112d03b06596b3b75",
-      "last_updated": "2026-03-21T23:20:12.867615+00:00",
+      "last_updated": "2026-03-22T00:45:41.684162+00:00",
       "file_count": 8,
       "size_bytes": 51168,
       "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying...",
       "ranking": {
-        "score": 23.2,
+        "score": 27.7,
         "tier": "C"
       }
     },
@@ -272,13 +302,13 @@
         "3-ship"
       ],
       "checksum": "aab3ec9ea2f7bbf200b9b15611e6a7cf",
-      "last_updated": "2026-03-21T23:20:12.905190+00:00",
+      "last_updated": "2026-03-22T00:45:41.865630+00:00",
       "file_count": 54,
       "size_bytes": 122630697,
       "description": "|",
       "ranking": {
-        "score": 68.8,
-        "tier": "A"
+        "score": 100.0,
+        "tier": "S"
       }
     },
     "canary": {
@@ -287,12 +317,12 @@
         "3-ship"
       ],
       "checksum": "f47fbf3fc2445c265c79578bc0b326dd",
-      "last_updated": "2026-03-21T23:20:12.932387+00:00",
+      "last_updated": "2026-03-22T00:45:41.867555+00:00",
       "file_count": 2,
       "size_bytes": 30268,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.5,
         "tier": "C"
       }
     },
@@ -302,12 +332,12 @@
         "3-ship"
       ],
       "checksum": "00b3549521a791e9b843a44eadd04d27",
-      "last_updated": "2026-03-21T23:20:12.934124+00:00",
+      "last_updated": "2026-03-22T00:45:41.867802+00:00",
       "file_count": 3,
       "size_bytes": 9064,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 28.0,
         "tier": "C"
       }
     },
@@ -317,13 +347,13 @@
         "7-retain"
       ],
       "checksum": "162c9cb5d5f60b6c92573b3d767a1b31",
-      "last_updated": "2026-03-21T23:20:12.939757+00:00",
+      "last_updated": "2026-03-22T00:45:41.868157+00:00",
       "file_count": 4,
       "size_bytes": 48525,
       "description": "When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.9,
+        "tier": "C"
       }
     },
     "codex": {
@@ -332,12 +362,12 @@
         "2-build"
       ],
       "checksum": "466d593b9bfcc669eb1d8a0f93946b3f",
-      "last_updated": "2026-03-21T23:20:12.942152+00:00",
+      "last_updated": "2026-03-22T00:45:41.868467+00:00",
       "file_count": 2,
       "size_bytes": 46231,
       "description": "|",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
         "tier": "C"
       }
     },
@@ -347,12 +377,12 @@
         "5-acquire"
       ],
       "checksum": "198aaa14247d7ffd80aad55350a542fe",
-      "last_updated": "2026-03-21T23:20:12.951723+00:00",
+      "last_updated": "2026-03-22T00:45:41.870449+00:00",
       "file_count": 7,
       "size_bytes": 36793,
       "description": "Write B2B cold emails and follow-up sequences that get replies. Use when the user wants to write cold outreach emails,...",
       "ranking": {
-        "score": 21.3,
+        "score": 25.0,
         "tier": "C"
       }
     },
@@ -363,12 +393,12 @@
         "5-acquire"
       ],
       "checksum": "e7b74bdbf04dc4c2e1cde4a6fda2bf87",
-      "last_updated": "2026-03-21T23:20:12.953570+00:00",
+      "last_updated": "2026-03-22T00:45:41.871157+00:00",
       "file_count": 4,
       "size_bytes": 28027,
       "description": "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when...",
       "ranking": {
-        "score": 23.1,
+        "score": 26.2,
         "tier": "C"
       }
     },
@@ -378,13 +408,13 @@
         "4-get-found"
       ],
       "checksum": "b36b7c036e2f03d6a3e64b49977fa4dc",
-      "last_updated": "2026-03-21T23:20:12.955252+00:00",
+      "last_updated": "2026-03-22T00:45:41.871642+00:00",
       "file_count": 3,
       "size_bytes": 27241,
       "description": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.6,
+        "tier": "C"
       }
     },
     "copy-editing": {
@@ -393,13 +423,13 @@
         "4-get-found"
       ],
       "checksum": "44daa44e140f7f1471d83adedba7bd4d",
-      "last_updated": "2026-03-21T23:20:12.956665+00:00",
+      "last_updated": "2026-03-22T00:45:41.871991+00:00",
       "file_count": 3,
       "size_bytes": 29247,
       "description": "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.6,
+        "tier": "C"
       }
     },
     "copywriting": {
@@ -408,13 +438,13 @@
         "4-get-found"
       ],
       "checksum": "a89f3aea36c704a73fc186149848de11",
-      "last_updated": "2026-03-21T23:20:12.958543+00:00",
+      "last_updated": "2026-03-22T00:45:41.872333+00:00",
       "file_count": 4,
       "size_bytes": 29262,
       "description": "When the user wants to write, rewrite, or improve marketing copy for any page \u2014 including homepage, landing pages,...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.9,
+        "tier": "C"
       }
     },
     "design-consultation": {
@@ -423,12 +453,12 @@
         "2-build"
       ],
       "checksum": "a5316008ad5c6c2181dfe8808491a18e",
-      "last_updated": "2026-03-21T23:20:12.959249+00:00",
+      "last_updated": "2026-03-22T00:45:41.872701+00:00",
       "file_count": 2,
       "size_bytes": 51862,
       "description": "|",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
         "tier": "C"
       }
     },
@@ -438,12 +468,12 @@
         "3-ship"
       ],
       "checksum": "00d2c649fcc16443709f3c965e4223c8",
-      "last_updated": "2026-03-21T23:20:12.959938+00:00",
+      "last_updated": "2026-03-22T00:45:41.872955+00:00",
       "file_count": 2,
       "size_bytes": 55214,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.7,
         "tier": "C"
       }
     },
@@ -453,12 +483,12 @@
         "3-ship"
       ],
       "checksum": "464e268b5cefb1c6c05c6d62bd0c447b",
-      "last_updated": "2026-03-21T23:20:12.961038+00:00",
+      "last_updated": "2026-03-22T00:45:41.873145+00:00",
       "file_count": 2,
       "size_bytes": 41477,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.5,
         "tier": "C"
       }
     },
@@ -468,13 +498,13 @@
         "8-power-tools"
       ],
       "checksum": "7fb9bbce8fc8fd031140d31fcfa138f1",
-      "last_updated": "2026-03-21T23:20:12.983263+00:00",
+      "last_updated": "2026-03-22T00:45:41.873390+00:00",
       "file_count": 61,
       "size_bytes": 1121303,
       "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers...",
       "ranking": {
-        "score": 22.3,
-        "tier": "C"
+        "score": 43.8,
+        "tier": "B"
       }
     },
     "email-sequence": {
@@ -484,12 +514,12 @@
         "7-retain"
       ],
       "checksum": "d03acb8b59ac725fa187d374503c745d",
-      "last_updated": "2026-03-21T23:20:12.985161+00:00",
+      "last_updated": "2026-03-22T00:45:41.878982+00:00",
       "file_count": 5,
       "size_bytes": 35624,
       "description": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email...",
       "ranking": {
-        "score": 21.2,
+        "score": 24.4,
         "tier": "C"
       }
     },
@@ -499,12 +529,12 @@
         "2-build"
       ],
       "checksum": "37939229bd59f8a4cc8c7bfd51b2b3eb",
-      "last_updated": "2026-03-21T23:20:12.985747+00:00",
+      "last_updated": "2026-03-22T00:45:41.879265+00:00",
       "file_count": 1,
       "size_bytes": 2459,
       "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
       "ranking": {
-        "score": 23.1,
+        "score": 25.0,
         "tier": "C"
       }
     },
@@ -514,12 +544,12 @@
         "6-convert"
       ],
       "checksum": "7cbee7b7ae41e452834652b2847afc6d",
-      "last_updated": "2026-03-21T23:20:12.987202+00:00",
+      "last_updated": "2026-03-22T00:45:41.879443+00:00",
       "file_count": 2,
       "size_bytes": 17506,
       "description": "When the user wants to optimize any form that is NOT signup/registration \u2014 including lead capture forms, contact forms,...",
       "ranking": {
-        "score": 21.2,
+        "score": 23.4,
         "tier": "C"
       }
     },
@@ -529,13 +559,13 @@
         "4-get-found"
       ],
       "checksum": "9c4dfdf0a8b83c05ff44cb0899f75f47",
-      "last_updated": "2026-03-21T23:20:12.988591+00:00",
+      "last_updated": "2026-03-22T00:45:41.879854+00:00",
       "file_count": 3,
       "size_bytes": 16227,
       "description": "When the user wants to plan, evaluate, or build a free tool for marketing purposes \u2014 lead generation, SEO value, or...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.6,
+        "tier": "C"
       }
     },
     "freeze": {
@@ -544,12 +574,12 @@
         "8-power-tools"
       ],
       "checksum": "b924bf43f58936a097e79591de98acdc",
-      "last_updated": "2026-03-21T23:20:12.989847+00:00",
+      "last_updated": "2026-03-22T00:45:41.880125+00:00",
       "file_count": 3,
       "size_bytes": 8221,
       "description": "|",
       "ranking": {
-        "score": 21.2,
+        "score": 23.7,
         "tier": "C"
       }
     },
@@ -559,12 +589,27 @@
         "2-build"
       ],
       "checksum": "60b3f39d40841422e04215d8c3035ac0",
-      "last_updated": "2026-03-21T23:20:12.990509+00:00",
+      "last_updated": "2026-03-22T00:45:41.880334+00:00",
       "file_count": 2,
       "size_bytes": 14614,
       "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to...",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
+        "tier": "C"
+      }
+    },
+    "git-workflow": {
+      "category": "9-git-testing",
+      "phases": [
+        "9-git-testing"
+      ],
+      "checksum": "0540d00a23004abc73c2e83d5b6a9880",
+      "last_updated": "2026-04-01T19:13:03.223336+00:00",
+      "file_count": 1,
+      "size_bytes": 12872,
+      "description": "Automate git branch creation, commit message generation, and PR workflows using Conventional Commits. Use when creating...",
+      "ranking": {
+        "score": 27.2,
         "tier": "C"
       }
     },
@@ -573,14 +618,14 @@
       "phases": [
         "2-build"
       ],
-      "checksum": "cf4179725ccdd5716d66cde65d6bb7e6",
-      "last_updated": "2026-03-21T23:22:57.304049+00:00",
-      "file_count": 2172,
-      "size_bytes": 142867560,
-      "description": "|",
+      "checksum": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_updated": "2026-03-22T00:45:41.880443+00:00",
+      "file_count": 0,
+      "size_bytes": 0,
+      "description": "",
       "ranking": {
-        "score": 100.0,
-        "tier": "S"
+        "score": 10.9,
+        "tier": "D"
       }
     },
     "guard": {
@@ -589,12 +634,12 @@
         "3-ship"
       ],
       "checksum": "3397fe6c603f828e922e27919dd33c79",
-      "last_updated": "2026-03-21T23:20:13.856540+00:00",
+      "last_updated": "2026-03-22T00:45:41.880603+00:00",
       "file_count": 2,
       "size_bytes": 6204,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.5,
         "tier": "C"
       }
     },
@@ -603,13 +648,28 @@
       "phases": [
         "8-power-tools"
       ],
-      "checksum": "aee5d6b376c020ab7fdb3cae8e5cde39",
-      "last_updated": "2026-03-21T23:20:13.867150+00:00",
-      "file_count": 28,
-      "size_bytes": 189304,
+      "checksum": "d8984443337a5723e12429aa6cae00af",
+      "last_updated": "2026-03-22T03:48:37.308075+00:00",
+      "file_count": 30,
+      "size_bytes": 249315,
       "description": "Generate production-ready Claude Code hooks with interactive Q&A, automated installation, and enhanced validation....",
       "ranking": {
-        "score": 21.6,
+        "score": 32.9,
+        "tier": "C"
+      }
+    },
+    "impeccable": {
+      "category": "2-build",
+      "phases": [
+        "2-build"
+      ],
+      "checksum": "52769eb250345db7d5361f0d10f7fe07",
+      "last_updated": "2026-04-09T17:52:10.142023+00:00",
+      "file_count": 1,
+      "size_bytes": 2369,
+      "description": "Production-grade design system for AI-assisted frontend development. Comprehensive typography, color (OKLCH), layout,...",
+      "ranking": {
+        "score": 25.0,
         "tier": "C"
       }
     },
@@ -619,12 +679,42 @@
         "2-build"
       ],
       "checksum": "80adc930a60a9892622eec09828d5bf0",
-      "last_updated": "2026-03-21T23:20:13.867806+00:00",
+      "last_updated": "2026-03-22T00:45:41.883514+00:00",
       "file_count": 2,
       "size_bytes": 29665,
       "description": "|",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
+        "tier": "C"
+      }
+    },
+    "jest-vitest": {
+      "category": "9-git-testing",
+      "phases": [
+        "9-git-testing"
+      ],
+      "checksum": "b7e73381d15cf3a46e86d1834276fd9c",
+      "last_updated": "2026-04-01T18:41:40.713764+00:00",
+      "file_count": 1,
+      "size_bytes": 9413,
+      "description": "Run, debug, and generate unit and integration tests using Jest or Vitest. Use when you need to run a test suite and...",
+      "ranking": {
+        "score": 27.2,
+        "tier": "C"
+      }
+    },
+    "k6-load-testing": {
+      "category": "9-git-testing",
+      "phases": [
+        "9-git-testing"
+      ],
+      "checksum": "6332055f365db4863443f21ea926c983",
+      "last_updated": "2026-04-01T18:41:40.746376+00:00",
+      "file_count": 1,
+      "size_bytes": 12977,
+      "description": "Load test APIs and web apps with k6 to find performance bottlenecks before launch. Use when you need to know how your...",
+      "ranking": {
+        "score": 27.2,
         "tier": "C"
       }
     },
@@ -634,12 +724,12 @@
         "3-ship"
       ],
       "checksum": "1459b641abda462d5b61f1415d163559",
-      "last_updated": "2026-03-21T23:20:13.868383+00:00",
+      "last_updated": "2026-03-22T00:45:41.883737+00:00",
       "file_count": 2,
       "size_bytes": 58258,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.7,
         "tier": "C"
       }
     },
@@ -649,13 +739,13 @@
         "4-get-found"
       ],
       "checksum": "6c340291dfb13f2fe47398112b8ffacc",
-      "last_updated": "2026-03-21T23:20:13.869282+00:00",
+      "last_updated": "2026-03-22T00:45:41.883938+00:00",
       "file_count": 2,
       "size_bytes": 19230,
       "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.3,
+        "tier": "C"
       }
     },
     "lead-magnets": {
@@ -664,13 +754,13 @@
         "4-get-found"
       ],
       "checksum": "3ec1c361f10d2831c0119554a1035220",
-      "last_updated": "2026-03-21T23:20:13.870686+00:00",
+      "last_updated": "2026-03-22T00:45:41.884161+00:00",
       "file_count": 3,
       "size_bytes": 21057,
       "description": "When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. Also use when the...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.6,
+        "tier": "C"
       }
     },
     "manage-skills": {
@@ -679,12 +769,12 @@
         "8-power-tools"
       ],
       "checksum": "3d2f8bf7087e5183e6644f487a64dd7b",
-      "last_updated": "2026-03-21T23:22:41.079674+00:00",
+      "last_updated": "2026-03-22T00:45:41.884411+00:00",
       "file_count": 1,
       "size_bytes": 2432,
       "description": "Install, update, list, or remove Claude Code skills from the amazing_cc_skills collection. Use when the user mentions...",
       "ranking": {
-        "score": 21.2,
+        "score": 23.1,
         "tier": "C"
       }
     },
@@ -694,13 +784,13 @@
         "4-get-found"
       ],
       "checksum": "fa6631cc7a04464645f5faf6f3556382",
-      "last_updated": "2026-03-21T23:20:13.872247+00:00",
+      "last_updated": "2026-03-22T00:45:41.884717+00:00",
       "file_count": 3,
       "size_bytes": 26358,
       "description": "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.6,
+        "tier": "C"
       }
     },
     "marketing-psychology": {
@@ -709,13 +799,13 @@
         "4-get-found"
       ],
       "checksum": "62fda18ba6fa2ecec6defd40a64553f2",
-      "last_updated": "2026-03-21T23:20:13.873243+00:00",
+      "last_updated": "2026-03-22T00:45:41.884938+00:00",
       "file_count": 2,
       "size_bytes": 27800,
       "description": "When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.3,
+        "tier": "C"
       }
     },
     "notebooklm": {
@@ -723,14 +813,14 @@
       "phases": [
         "8-power-tools"
       ],
-      "checksum": "9ebfd901ffb62b07cdcab027a31178fd",
-      "last_updated": "2026-03-21T23:20:13.881447+00:00",
-      "file_count": 49,
-      "size_bytes": 497985,
-      "description": "Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed...",
+      "checksum": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_updated": "2026-03-22T00:45:41.885057+00:00",
+      "file_count": 0,
+      "size_bytes": 0,
+      "description": "",
       "ranking": {
-        "score": 22.0,
-        "tier": "C"
+        "score": 10.0,
+        "tier": "D"
       }
     },
     "office-hours": {
@@ -739,12 +829,12 @@
         "1-validate"
       ],
       "checksum": "41a930e509fbc98e01ddff1eb72823c3",
-      "last_updated": "2026-03-21T23:20:13.891685+00:00",
+      "last_updated": "2026-03-22T00:45:41.885242+00:00",
       "file_count": 2,
       "size_bytes": 74961,
       "description": "|",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
         "tier": "C"
       }
     },
@@ -754,12 +844,12 @@
         "6-convert"
       ],
       "checksum": "533f2006f73d41ddf5103c7d60813ebf",
-      "last_updated": "2026-03-21T23:20:13.893040+00:00",
+      "last_updated": "2026-03-22T00:45:41.885575+00:00",
       "file_count": 3,
       "size_bytes": 20717,
       "description": "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also...",
       "ranking": {
-        "score": 21.2,
+        "score": 23.7,
         "tier": "C"
       }
     },
@@ -769,12 +859,12 @@
         "6-convert"
       ],
       "checksum": "afab9725096d67d691475c0a7e058fbe",
-      "last_updated": "2026-03-21T23:20:13.894447+00:00",
+      "last_updated": "2026-03-22T00:45:41.885986+00:00",
       "file_count": 3,
       "size_bytes": 21606,
       "description": "When the user wants to optimize, improve, or increase conversions on any marketing page \u2014 including homepage, landing...",
       "ranking": {
-        "score": 21.2,
+        "score": 23.7,
         "tier": "C"
       }
     },
@@ -784,12 +874,12 @@
         "5-acquire"
       ],
       "checksum": "a8a228bdbe123515d579165d9ff745d1",
-      "last_updated": "2026-03-21T23:20:13.896556+00:00",
+      "last_updated": "2026-03-22T00:45:41.886454+00:00",
       "file_count": 5,
       "size_bytes": 35208,
       "description": "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X,...",
       "ranking": {
-        "score": 21.2,
+        "score": 24.4,
         "tier": "C"
       }
     },
@@ -799,12 +889,12 @@
         "6-convert"
       ],
       "checksum": "3544af68ab899381412adf45c9921a78",
-      "last_updated": "2026-03-21T23:20:13.898146+00:00",
+      "last_updated": "2026-03-22T00:45:41.887032+00:00",
       "file_count": 3,
       "size_bytes": 17670,
       "description": "When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use...",
       "ranking": {
-        "score": 21.2,
+        "score": 23.7,
         "tier": "C"
       }
     },
@@ -814,12 +904,27 @@
         "8-power-tools"
       ],
       "checksum": "e58c156cec83821d317b53f7a7448739",
-      "last_updated": "2026-03-21T23:20:13.902554+00:00",
+      "last_updated": "2026-03-22T00:45:41.887513+00:00",
       "file_count": 12,
       "size_bytes": 58692,
       "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables...",
       "ranking": {
-        "score": 21.3,
+        "score": 26.7,
+        "tier": "C"
+      }
+    },
+    "phone-notify": {
+      "category": "8-power-tools",
+      "phases": [
+        "8-power-tools"
+      ],
+      "checksum": "bdc2b488b790c5c795b1cbd1fc6f7b07",
+      "last_updated": "2026-04-01T18:48:18.710968+00:00",
+      "file_count": 1,
+      "size_bytes": 12702,
+      "description": "Send notifications to your phone when Claude finishes a task, with optional bidirectional reply so you can approve next...",
+      "ranking": {
+        "score": 23.1,
         "tier": "C"
       }
     },
@@ -829,12 +934,12 @@
         "1-validate"
       ],
       "checksum": "5c0f0316a6786d14d94bce889a853aa8",
-      "last_updated": "2026-03-21T23:20:13.903213+00:00",
+      "last_updated": "2026-03-22T00:45:41.888204+00:00",
       "file_count": 2,
       "size_bytes": 139640,
       "description": "|",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
         "tier": "C"
       }
     },
@@ -844,12 +949,12 @@
         "2-build"
       ],
       "checksum": "b602109fd8255e500b362c1567a9d118",
-      "last_updated": "2026-03-21T23:20:13.903724+00:00",
+      "last_updated": "2026-03-22T00:45:41.888529+00:00",
       "file_count": 2,
       "size_bytes": 58785,
       "description": "|",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
         "tier": "C"
       }
     },
@@ -859,12 +964,42 @@
         "2-build"
       ],
       "checksum": "676b3321f9db29ce9183c0f01478707f",
-      "last_updated": "2026-03-21T23:20:13.904247+00:00",
+      "last_updated": "2026-03-22T00:45:41.888742+00:00",
       "file_count": 2,
       "size_bytes": 64860,
       "description": "|",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
+        "tier": "C"
+      }
+    },
+    "playwright-e2e": {
+      "category": "9-git-testing",
+      "phases": [
+        "9-git-testing"
+      ],
+      "checksum": "7fe1ec4cc0d70625f6184bc699463bb1",
+      "last_updated": "2026-04-01T18:41:40.704783+00:00",
+      "file_count": 1,
+      "size_bytes": 10478,
+      "description": "Write, run, and fix Playwright end-to-end tests for web apps. Use when you need to create E2E test suites, test user...",
+      "ranking": {
+        "score": 27.2,
+        "tier": "C"
+      }
+    },
+    "playwright-mcp-setup": {
+      "category": "9-git-testing",
+      "phases": [
+        "9-git-testing"
+      ],
+      "checksum": "5caf78a82fd26be281a41153ae689769",
+      "last_updated": "2026-04-01T18:41:40.724926+00:00",
+      "file_count": 1,
+      "size_bytes": 8225,
+      "description": "Configure the Playwright MCP server so Claude can directly control a browser \u2014 navigate pages, click elements, fill...",
+      "ranking": {
+        "score": 27.2,
         "tier": "C"
       }
     },
@@ -874,13 +1009,13 @@
         "4-get-found"
       ],
       "checksum": "e14171bca40d187bce4e7d4610a6335a",
-      "last_updated": "2026-03-21T23:20:13.904969+00:00",
+      "last_updated": "2026-03-22T00:45:41.888925+00:00",
       "file_count": 2,
       "size_bytes": 18418,
       "description": "When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.3,
+        "tier": "C"
       }
     },
     "pptx": {
@@ -889,13 +1024,13 @@
         "8-power-tools"
       ],
       "checksum": "1e779696a52fe0c950c6f454a4459519",
-      "last_updated": "2026-03-21T23:20:13.930157+00:00",
+      "last_updated": "2026-03-22T00:45:41.889370+00:00",
       "file_count": 59,
       "size_bytes": 1129944,
       "description": "Use this skill any time a .pptx file is involved in any way \u2014 as input, output, or both. This includes: creating slide...",
       "ranking": {
-        "score": 22.3,
-        "tier": "C"
+        "score": 43.2,
+        "tier": "B"
       }
     },
     "pricing-strategy": {
@@ -905,12 +1040,12 @@
         "7-retain"
       ],
       "checksum": "edbc33ba2fe9b95a6228165eb322363f",
-      "last_updated": "2026-03-21T23:20:13.932257+00:00",
+      "last_updated": "2026-03-22T00:45:41.895486+00:00",
       "file_count": 4,
       "size_bytes": 25535,
       "description": "When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions...",
       "ranking": {
-        "score": 21.2,
+        "score": 24.1,
         "tier": "C"
       }
     },
@@ -920,12 +1055,12 @@
         "1-validate"
       ],
       "checksum": "642ebf5a9e8161a894e4ef44f10e4fc9",
-      "last_updated": "2026-03-21T23:20:13.933052+00:00",
+      "last_updated": "2026-03-22T00:45:41.895847+00:00",
       "file_count": 2,
       "size_bytes": 13506,
       "description": "When the user wants to create or update their product marketing context document. Also use when the user mentions...",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
         "tier": "C"
       }
     },
@@ -935,13 +1070,13 @@
         "4-get-found"
       ],
       "checksum": "23bc6f3f762c3c68b278d81511db7129",
-      "last_updated": "2026-03-21T23:20:13.934553+00:00",
+      "last_updated": "2026-03-22T00:45:41.896258+00:00",
       "file_count": 3,
       "size_bytes": 22310,
       "description": "When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.6,
+        "tier": "C"
       }
     },
     "prompt-factory": {
@@ -950,13 +1085,13 @@
         "8-power-tools"
       ],
       "checksum": "915193ce64b68ca63d147c4d31ace33e",
-      "last_updated": "2026-03-21T23:20:13.962975+00:00",
+      "last_updated": "2026-03-22T00:45:41.897925+00:00",
       "file_count": 85,
       "size_bytes": 1075945,
       "description": "World-class prompt powerhouse that generates production-ready mega-prompts for any role, industry, and task through...",
       "ranking": {
-        "score": 22.6,
-        "tier": "C"
+        "score": 52.1,
+        "tier": "B"
       }
     },
     "qa": {
@@ -965,12 +1100,12 @@
         "3-ship"
       ],
       "checksum": "2aea9e73ef6ce47004aac1464f45a5e2",
-      "last_updated": "2026-03-21T23:20:13.964212+00:00",
+      "last_updated": "2026-03-22T00:45:41.904994+00:00",
       "file_count": 4,
       "size_bytes": 60971,
       "description": "|",
       "ranking": {
-        "score": 25.2,
+        "score": 28.3,
         "tier": "C"
       }
     },
@@ -980,12 +1115,12 @@
         "3-ship"
       ],
       "checksum": "230922087a175dd0975952f2863a2eef",
-      "last_updated": "2026-03-21T23:20:13.964969+00:00",
+      "last_updated": "2026-03-22T00:45:41.904622+00:00",
       "file_count": 2,
       "size_bytes": 32470,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.5,
         "tier": "C"
       }
     },
@@ -995,12 +1130,12 @@
         "2-build"
       ],
       "checksum": "dd0aadbca70fe3bedbd059b730a6edbb",
-      "last_updated": "2026-03-21T23:20:13.965404+00:00",
+      "last_updated": "2026-03-22T00:45:41.905103+00:00",
       "file_count": 1,
       "size_bytes": 6314,
       "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or...",
       "ranking": {
-        "score": 23.1,
+        "score": 25.0,
         "tier": "C"
       }
     },
@@ -1010,12 +1145,12 @@
         "5-acquire"
       ],
       "checksum": "986e1c4092b72984024186795630f62f",
-      "last_updated": "2026-03-21T23:20:13.967151+00:00",
+      "last_updated": "2026-03-22T00:45:41.905449+00:00",
       "file_count": 4,
       "size_bytes": 21259,
       "description": "When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy....",
       "ranking": {
-        "score": 21.2,
+        "score": 24.1,
         "tier": "C"
       }
     },
@@ -1025,12 +1160,12 @@
         "3-ship"
       ],
       "checksum": "63cadbc8d7fc010c89f402fe8dc7a370",
-      "last_updated": "2026-03-21T23:20:13.968533+00:00",
+      "last_updated": "2026-03-22T00:45:41.905755+00:00",
       "file_count": 2,
       "size_bytes": 59419,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.7,
         "tier": "C"
       }
     },
@@ -1040,12 +1175,12 @@
         "3-ship"
       ],
       "checksum": "84c0f2fe47e7c207f59f1f2fe83c3652",
-      "last_updated": "2026-03-21T23:20:13.970122+00:00",
+      "last_updated": "2026-03-22T00:45:41.906249+00:00",
       "file_count": 6,
       "size_bytes": 73387,
       "description": "|",
       "ranking": {
-        "score": 25.2,
+        "score": 29.2,
         "tier": "C"
       }
     },
@@ -1055,12 +1190,12 @@
         "5-acquire"
       ],
       "checksum": "21a8ca1d65aa2e1195d0e17c112d223d",
-      "last_updated": "2026-03-21T23:20:13.979571+00:00",
+      "last_updated": "2026-03-22T00:45:41.906534+00:00",
       "file_count": 6,
       "size_bytes": 53376,
       "description": "When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes....",
       "ranking": {
-        "score": 21.3,
+        "score": 24.7,
         "tier": "C"
       }
     },
@@ -1070,12 +1205,12 @@
         "5-acquire"
       ],
       "checksum": "2d4e59a3be5329e71ec2b2f66363af60",
-      "last_updated": "2026-03-21T23:20:13.986322+00:00",
+      "last_updated": "2026-03-22T00:45:41.907146+00:00",
       "file_count": 6,
       "size_bytes": 59514,
       "description": "When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also...",
       "ranking": {
-        "score": 21.3,
+        "score": 24.7,
         "tier": "C"
       }
     },
@@ -1085,13 +1220,13 @@
         "4-get-found"
       ],
       "checksum": "0d76ac1cdc96f351da474841ebc37db5",
-      "last_updated": "2026-03-21T23:20:13.987949+00:00",
+      "last_updated": "2026-03-22T00:45:41.907922+00:00",
       "file_count": 3,
       "size_bytes": 19457,
       "description": "When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.6,
+        "tier": "C"
       }
     },
     "seo-audit": {
@@ -1100,13 +1235,13 @@
         "4-get-found"
       ],
       "checksum": "a2357920126c5153e85082a2770a8197",
-      "last_updated": "2026-03-21T23:20:13.991385+00:00",
+      "last_updated": "2026-03-22T00:45:41.908242+00:00",
       "file_count": 3,
       "size_bytes": 27049,
       "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.6,
+        "tier": "C"
       }
     },
     "setup-browser-cookies": {
@@ -1115,12 +1250,12 @@
         "3-ship"
       ],
       "checksum": "7742367ca6663300330ddf6954c6bcb4",
-      "last_updated": "2026-03-21T23:20:13.992264+00:00",
+      "last_updated": "2026-03-22T00:45:41.908504+00:00",
       "file_count": 2,
       "size_bytes": 17974,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.5,
         "tier": "C"
       }
     },
@@ -1130,12 +1265,12 @@
         "3-ship"
       ],
       "checksum": "935f2697b427d69742d06782d6bc0cab",
-      "last_updated": "2026-03-21T23:20:13.992825+00:00",
+      "last_updated": "2026-03-22T00:45:41.908726+00:00",
       "file_count": 2,
       "size_bytes": 28276,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.5,
         "tier": "C"
       }
     },
@@ -1145,12 +1280,12 @@
         "3-ship"
       ],
       "checksum": "e8724349bc98902a0e89e04fe884c0a3",
-      "last_updated": "2026-03-21T23:20:13.994953+00:00",
+      "last_updated": "2026-03-22T00:45:41.909129+00:00",
       "file_count": 5,
       "size_bytes": 25566,
       "description": "Autonomous AI pentester for web apps and APIs. Run white-box security assessments with Shannon \u2014 analyzes source code,...",
       "ranking": {
-        "score": 25.2,
+        "score": 28.8,
         "tier": "C"
       }
     },
@@ -1160,12 +1295,12 @@
         "3-ship"
       ],
       "checksum": "9e334d50d08c9f84943b9131e570e336",
-      "last_updated": "2026-03-21T23:20:13.995609+00:00",
+      "last_updated": "2026-03-22T00:45:41.909400+00:00",
       "file_count": 2,
       "size_bytes": 95191,
       "description": "|",
       "ranking": {
-        "score": 25.0,
+        "score": 27.7,
         "tier": "C"
       }
     },
@@ -1175,12 +1310,12 @@
         "6-convert"
       ],
       "checksum": "aef459983c5dc1653eaa4d2f0b61695e",
-      "last_updated": "2026-03-21T23:20:13.996450+00:00",
+      "last_updated": "2026-03-22T00:45:41.909602+00:00",
       "file_count": 2,
       "size_bytes": 16673,
       "description": "When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the...",
       "ranking": {
-        "score": 21.2,
+        "score": 23.4,
         "tier": "C"
       }
     },
@@ -1190,13 +1325,13 @@
         "4-get-found"
       ],
       "checksum": "4ea79290ff2a6ff282dca970c285daf0",
-      "last_updated": "2026-03-21T23:20:13.998975+00:00",
+      "last_updated": "2026-03-22T00:45:41.909964+00:00",
       "file_count": 5,
       "size_bytes": 45043,
       "description": "When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 22.1,
+        "tier": "C"
       }
     },
     "slash-command-factory": {
@@ -1205,12 +1340,12 @@
         "8-power-tools"
       ],
       "checksum": "f941702e108eda00e2ff0fd91cc962ed",
-      "last_updated": "2026-03-21T23:20:14.001525+00:00",
+      "last_updated": "2026-03-22T00:45:41.910673+00:00",
       "file_count": 7,
       "size_bytes": 79195,
       "description": "Generate custom Claude Code slash commands through intelligent 5-7 question flow. Creates powerful commands for...",
       "ranking": {
-        "score": 21.3,
+        "score": 25.0,
         "tier": "C"
       }
     },
@@ -1220,13 +1355,13 @@
         "4-get-found"
       ],
       "checksum": "6b3aa63b696c8fddeea0daf9f73e0b28",
-      "last_updated": "2026-03-21T23:20:14.003700+00:00",
+      "last_updated": "2026-03-22T00:45:41.911193+00:00",
       "file_count": 5,
       "size_bytes": 28675,
       "description": "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram,...",
       "ranking": {
-        "score": 19.2,
-        "tier": "D"
+        "score": 22.1,
+        "tier": "C"
       }
     },
     "subagent-driven-development": {
@@ -1235,12 +1370,12 @@
         "2-build"
       ],
       "checksum": "105fd35249bd04d21d67a4a472c18353",
-      "last_updated": "2026-03-21T23:20:14.005249+00:00",
+      "last_updated": "2026-03-22T00:45:41.911706+00:00",
       "file_count": 4,
       "size_bytes": 19511,
       "description": "Use when executing implementation plans with independent tasks in the current session",
       "ranking": {
-        "score": 23.1,
+        "score": 26.2,
         "tier": "C"
       }
     },
@@ -1250,12 +1385,12 @@
         "2-build"
       ],
       "checksum": "a0c7108cc1ca432ea94640326c12b886",
-      "last_updated": "2026-03-21T23:20:14.009768+00:00",
+      "last_updated": "2026-03-22T00:45:41.911855+00:00",
       "file_count": 2,
       "size_bytes": 18118,
       "description": "Use when implementing any feature or bugfix, before writing implementation code",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
         "tier": "C"
       }
     },
@@ -1265,12 +1400,12 @@
         "8-power-tools"
       ],
       "checksum": "9f395e7120c2a2576f03caec17164680",
-      "last_updated": "2026-03-21T23:20:14.010453+00:00",
+      "last_updated": "2026-03-22T00:45:41.911994+00:00",
       "file_count": 2,
       "size_bytes": 2598,
       "description": "|",
       "ranking": {
-        "score": 21.2,
+        "score": 23.4,
         "tier": "C"
       }
     },
@@ -1280,12 +1415,12 @@
         "2-build"
       ],
       "checksum": "068743993231737c40eb5656ee0ac629",
-      "last_updated": "2026-03-21T23:20:14.010784+00:00",
+      "last_updated": "2026-03-22T00:45:41.912072+00:00",
       "file_count": 1,
       "size_bytes": 5635,
       "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans -...",
       "ranking": {
-        "score": 23.1,
+        "score": 25.0,
         "tier": "C"
       }
     },
@@ -1295,12 +1430,12 @@
         "8-power-tools"
       ],
       "checksum": "2ad2b60892fd349befe0a0c7b61246df",
-      "last_updated": "2026-03-21T23:20:14.026532+00:00",
+      "last_updated": "2026-03-22T00:45:41.915391+00:00",
       "file_count": 47,
       "size_bytes": 171279,
       "description": "Complete Valyu API toolkit for AI agents. Use this skill when asked to perform real-time search across web, academic,...",
       "ranking": {
-        "score": 21.8,
+        "score": 38.7,
         "tier": "C"
       }
     },
@@ -1310,12 +1445,12 @@
         "2-build"
       ],
       "checksum": "38c62a0c5551595518237217efba48ed",
-      "last_updated": "2026-03-21T23:20:14.027746+00:00",
+      "last_updated": "2026-03-22T00:45:41.915670+00:00",
       "file_count": 2,
       "size_bytes": 7113,
       "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
       "ranking": {
-        "score": 23.1,
+        "score": 25.5,
         "tier": "C"
       }
     },
@@ -1325,12 +1460,12 @@
         "2-build"
       ],
       "checksum": "472473a2ebd72bd91ec6ec3e41834111",
-      "last_updated": "2026-03-21T23:20:14.030586+00:00",
+      "last_updated": "2026-03-22T00:45:41.916496+00:00",
       "file_count": 7,
       "size_bytes": 103006,
       "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
       "ranking": {
-        "score": 23.2,
+        "score": 27.3,
         "tier": "C"
       }
     },
@@ -1340,13 +1475,13 @@
         "8-power-tools"
       ],
       "checksum": "b0ce1509913213d2bde5c41dd3ebffca",
-      "last_updated": "2026-03-21T23:20:14.050620+00:00",
+      "last_updated": "2026-03-22T00:45:41.916723+00:00",
       "file_count": 54,
       "size_bytes": 1093063,
       "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to:...",
       "ranking": {
-        "score": 22.1,
-        "tier": "C"
+        "score": 41.5,
+        "tier": "B"
       }
     }
   }

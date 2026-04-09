@@ -36,7 +36,7 @@ CATEGORIES = {
         "question": "How do I build this?",
         "skills": [
             "writing-plans", "executing-plans", "frontend-design",
-            "design-consultation", "plan-eng-review", "plan-design-review",
+            "design-consultation", "impeccable", "plan-eng-review", "plan-design-review",
             "investigate", "test-driven-development",
             "subagent-driven-development", "using-git-worktrees",
             "receiving-code-review", "writing-skills", "gstack", "codex",
@@ -99,6 +99,16 @@ CATEGORIES = {
             "prompt-factory", "agent-factory", "slash-command-factory",
             "hook-factory", "manage-skills", "pdf", "docx", "pptx", "xlsx",
             "notebooklm", "valyu-best-practices", "freeze", "unfreeze",
+            "phone-notify",
+        ],
+    },
+    "9-git-testing": {
+        "label": "Git & Testing",
+        "phase": 9,
+        "question": "How do I test and manage code quality?",
+        "skills": [
+            "git-workflow", "playwright-e2e", "jest-vitest",
+            "playwright-mcp-setup", "appium-mobile", "k6-load-testing",
         ],
     },
 }

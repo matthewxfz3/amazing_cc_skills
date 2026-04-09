@@ -47,7 +47,7 @@ SCENARIOS = {
             "build-the-ui": {
                 "trigger": "I need to build a frontend that looks professional",
                 "problem": "Need production-grade UI, not generic AI-looking output",
-                "skills": ["frontend-design", "design-consultation"],
+                "skills": ["frontend-design", "impeccable", "design-consultation"],
             },
             "review-architecture": {
                 "trigger": "I want someone to check my architecture before I build",
@@ -321,6 +321,51 @@ SCENARIOS = {
             },
         },
     },
+    "9-git-testing": {
+        "label": "Git & Testing",
+        "scenarios": {
+            "automate-git-workflow": {
+                "trigger": "I want consistent branch names, commit messages, and PR descriptions",
+                "problem": "Manual git operations are inconsistent; no Conventional Commits or branch naming standards",
+                "skills": ["git-workflow"],
+            },
+            "write-e2e-tests": {
+                "trigger": "I need E2E tests that simulate real user flows in a browser",
+                "problem": "No end-to-end test coverage; manual testing is slow and unreliable",
+                "skills": ["playwright-e2e", "qa"],
+            },
+            "run-unit-tests": {
+                "trigger": "I need to run my test suite, understand failures, and generate coverage",
+                "problem": "Test failures are unclear; no coverage baseline; unsure which framework to use",
+                "skills": ["jest-vitest", "test-driven-development"],
+            },
+            "give-claude-a-browser": {
+                "trigger": "I want Claude to control a browser directly during our conversation",
+                "problem": "Need interactive browser automation without writing test scripts first",
+                "skills": ["playwright-mcp-setup", "browse"],
+            },
+            "test-mobile-app": {
+                "trigger": "I need to automate testing of my iOS or Android app",
+                "problem": "No automated mobile test coverage; manual device testing is slow",
+                "skills": ["appium-mobile"],
+            },
+            "load-test-before-launch": {
+                "trigger": "I need to know how my app behaves under traffic before launch",
+                "problem": "No performance baseline; don't know if the app will hold up under load",
+                "skills": ["k6-load-testing", "benchmark"],
+            },
+            "resolve-merge-conflicts": {
+                "trigger": "I have merge conflicts and need help resolving them correctly",
+                "problem": "Conflicts are confusing; risk of losing work or accepting wrong changes",
+                "skills": ["git-workflow"],
+            },
+            "clean-up-git-history": {
+                "trigger": "My branch history is messy with WIP commits before I open a PR",
+                "problem": "Giant WIP commits, unclear history, reviewers can't follow the changes",
+                "skills": ["git-workflow"],
+            },
+        },
+    },
     "8-power-tools": {
         "label": "Power Tools",
         "scenarios": {
@@ -363,6 +408,21 @@ SCENARIOS = {
                 "trigger": "I want to restrict edits to one folder while debugging",
                 "problem": "Risk of accidentally changing unrelated code",
                 "skills": ["freeze", "unfreeze"],
+            },
+            "notify-when-done": {
+                "trigger": "I want my phone to ping me when Claude finishes a long task",
+                "problem": "Sitting at the computer waiting for Claude to finish; missing completions",
+                "skills": ["phone-notify", "hook-factory"],
+            },
+            "approve-from-phone": {
+                "trigger": "I want to approve or reject Claude's permission requests from my phone",
+                "problem": "Claude pauses for dangerous commands but I'm not at my desk",
+                "skills": ["phone-notify"],
+            },
+            "reply-from-phone": {
+                "trigger": "I want to continue a Claude task from my phone after it finishes",
+                "problem": "Task finished while I was away; need to give Claude the next step remotely",
+                "skills": ["phone-notify"],
             },
         },
     },

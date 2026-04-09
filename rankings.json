@@ -36,14 +36,14 @@
     }
   },
   "meta": {
-    "last_updated": "2026-03-22T00:37:45.790840+00:00",
-    "total_skills": 79,
-    "total_scenarios": 63,
+    "last_updated": "2026-04-09T17:53:02.948257+00:00",
+    "total_skills": 87,
+    "total_scenarios": 74,
     "version": "2.0.0",
     "generated_by": "lib/rank.py"
   },
   "repo_signals": {
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -64,7 +64,8 @@
       "5-acquire": 1.1,
       "6-convert": 1.1,
       "7-retain": 1.0,
-      "8-power-tools": 1.1
+      "8-power-tools": 1.1,
+      "9-git-testing": 1.3
     },
     "tiers": {
       "S": {
@@ -91,563 +92,619 @@
   },
   "tier_summary": {
     "S": 1,
-    "A": 1,
-    "C": 61,
-    "D": 16
+    "B": 4,
+    "C": 80,
+    "D": 2
   },
   "leaderboard": [
     {
       "rank": 1,
-      "name": "gstack",
+      "name": "browse",
       "score": 100.0,
       "tier": "S",
-      "phase": "2-build"
+      "phase": "3-ship"
     },
     {
       "rank": 2,
-      "name": "browse",
-      "score": 68.8,
-      "tier": "A",
-      "phase": "3-ship"
+      "name": "prompt-factory",
+      "score": 52.1,
+      "tier": "B",
+      "phase": "8-power-tools"
     },
     {
       "rank": 3,
-      "name": "qa",
-      "score": 25.2,
-      "tier": "C",
-      "phase": "3-ship"
+      "name": "docx",
+      "score": 43.8,
+      "tier": "B",
+      "phase": "8-power-tools"
     },
     {
       "rank": 4,
-      "name": "review",
-      "score": 25.2,
-      "tier": "C",
-      "phase": "3-ship"
+      "name": "pptx",
+      "score": 43.2,
+      "tier": "B",
+      "phase": "8-power-tools"
     },
     {
       "rank": 5,
-      "name": "shannon",
-      "score": 25.2,
-      "tier": "C",
-      "phase": "3-ship"
+      "name": "xlsx",
+      "score": 41.5,
+      "tier": "B",
+      "phase": "8-power-tools"
     },
     {
       "rank": 6,
-      "name": "benchmark",
-      "score": 25.0,
+      "name": "valyu-best-practices",
+      "score": 38.7,
       "tier": "C",
-      "phase": "3-ship"
+      "phase": "8-power-tools"
     },
     {
       "rank": 7,
-      "name": "canary",
-      "score": 25.0,
+      "name": "hook-factory",
+      "score": 32.9,
       "tier": "C",
-      "phase": "3-ship"
+      "phase": "8-power-tools"
     },
     {
       "rank": 8,
-      "name": "careful",
-      "score": 25.0,
+      "name": "review",
+      "score": 29.2,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 9,
-      "name": "design-review",
-      "score": 25.0,
+      "name": "shannon",
+      "score": 28.8,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 10,
-      "name": "document-release",
-      "score": 25.0,
+      "name": "qa",
+      "score": 28.3,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 11,
-      "name": "guard",
-      "score": 25.0,
+      "name": "careful",
+      "score": 28.0,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 12,
-      "name": "land-and-deploy",
-      "score": 25.0,
+      "name": "brainstorming",
+      "score": 27.7,
       "tier": "C",
-      "phase": "3-ship"
+      "phase": "1-validate"
     },
     {
       "rank": 13,
-      "name": "qa-only",
-      "score": 25.0,
+      "name": "design-review",
+      "score": 27.7,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 14,
-      "name": "retro",
-      "score": 25.0,
+      "name": "land-and-deploy",
+      "score": 27.7,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 15,
-      "name": "setup-browser-cookies",
-      "score": 25.0,
+      "name": "retro",
+      "score": 27.7,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 16,
-      "name": "setup-deploy",
-      "score": 25.0,
+      "name": "ship",
+      "score": 27.7,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 17,
-      "name": "ship",
-      "score": 25.0,
+      "name": "benchmark",
+      "score": 27.5,
       "tier": "C",
       "phase": "3-ship"
     },
     {
       "rank": 18,
-      "name": "brainstorming",
-      "score": 23.2,
+      "name": "canary",
+      "score": 27.5,
       "tier": "C",
-      "phase": "1-validate"
+      "phase": "3-ship"
     },
     {
       "rank": 19,
-      "name": "writing-skills",
-      "score": 23.2,
+      "name": "document-release",
+      "score": 27.5,
       "tier": "C",
-      "phase": "2-build"
+      "phase": "3-ship"
     },
     {
       "rank": 20,
-      "name": "codex",
-      "score": 23.1,
+      "name": "guard",
+      "score": 27.5,
       "tier": "C",
-      "phase": "2-build"
+      "phase": "3-ship"
     },
     {
       "rank": 21,
-      "name": "competitor-alternatives",
-      "score": 23.1,
+      "name": "qa-only",
+      "score": 27.5,
       "tier": "C",
-      "phase": "1-validate"
+      "phase": "3-ship"
     },
     {
       "rank": 22,
-      "name": "design-consultation",
-      "score": 23.1,
+      "name": "setup-browser-cookies",
+      "score": 27.5,
       "tier": "C",
-      "phase": "2-build"
+      "phase": "3-ship"
     },
     {
       "rank": 23,
-      "name": "executing-plans",
-      "score": 23.1,
+      "name": "setup-deploy",
+      "score": 27.5,
       "tier": "C",
-      "phase": "2-build"
+      "phase": "3-ship"
     },
     {
       "rank": 24,
-      "name": "frontend-design",
-      "score": 23.1,
+      "name": "writing-skills",
+      "score": 27.3,
       "tier": "C",
       "phase": "2-build"
     },
     {
       "rank": 25,
-      "name": "investigate",
-      "score": 23.1,
+      "name": "appium-mobile",
+      "score": 27.2,
       "tier": "C",
-      "phase": "2-build"
+      "phase": "9-git-testing"
     },
     {
       "rank": 26,
-      "name": "office-hours",
-      "score": 23.1,
+      "name": "git-workflow",
+      "score": 27.2,
       "tier": "C",
-      "phase": "1-validate"
+      "phase": "9-git-testing"
     },
     {
       "rank": 27,
-      "name": "plan-ceo-review",
-      "score": 23.1,
+      "name": "jest-vitest",
+      "score": 27.2,
       "tier": "C",
-      "phase": "1-validate"
+      "phase": "9-git-testing"
     },
     {
       "rank": 28,
-      "name": "plan-design-review",
-      "score": 23.1,
+      "name": "k6-load-testing",
+      "score": 27.2,
       "tier": "C",
-      "phase": "2-build"
+      "phase": "9-git-testing"
     },
     {
       "rank": 29,
-      "name": "plan-eng-review",
-      "score": 23.1,
+      "name": "playwright-e2e",
+      "score": 27.2,
       "tier": "C",
-      "phase": "2-build"
+      "phase": "9-git-testing"
     },
     {
       "rank": 30,
-      "name": "product-marketing-context",
-      "score": 23.1,
+      "name": "playwright-mcp-setup",
+      "score": 27.2,
+      "tier": "C",
+      "phase": "9-git-testing"
+    },
+    {
+      "rank": 31,
+      "name": "pdf",
+      "score": 26.7,
+      "tier": "C",
+      "phase": "8-power-tools"
+    },
+    {
+      "rank": 32,
+      "name": "competitor-alternatives",
+      "score": 26.2,
       "tier": "C",
       "phase": "1-validate"
     },
     {
-      "rank": 31,
-      "name": "receiving-code-review",
-      "score": 23.1,
-      "tier": "C",
-      "phase": "2-build"
-    },
-    {
-      "rank": 32,
-      "name": "subagent-driven-development",
-      "score": 23.1,
-      "tier": "C",
-      "phase": "2-build"
-    },
-    {
       "rank": 33,
-      "name": "test-driven-development",
-      "score": 23.1,
+      "name": "subagent-driven-development",
+      "score": 26.2,
       "tier": "C",
       "phase": "2-build"
     },
     {
       "rank": 34,
-      "name": "using-git-worktrees",
-      "score": 23.1,
+      "name": "codex",
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build"
     },
     {
       "rank": 35,
-      "name": "writing-plans",
-      "score": 23.1,
+      "name": "design-consultation",
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build"
     },
     {
       "rank": 36,
-      "name": "prompt-factory",
-      "score": 22.6,
+      "name": "frontend-design",
+      "score": 25.5,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "2-build"
     },
     {
       "rank": 37,
-      "name": "docx",
-      "score": 22.3,
+      "name": "investigate",
+      "score": 25.5,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "2-build"
     },
     {
       "rank": 38,
-      "name": "pptx",
-      "score": 22.3,
+      "name": "office-hours",
+      "score": 25.5,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "1-validate"
     },
     {
       "rank": 39,
-      "name": "xlsx",
-      "score": 22.1,
+      "name": "plan-ceo-review",
+      "score": 25.5,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "1-validate"
     },
     {
       "rank": 40,
-      "name": "notebooklm",
-      "score": 22.0,
+      "name": "plan-design-review",
+      "score": 25.5,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "2-build"
     },
     {
       "rank": 41,
-      "name": "valyu-best-practices",
-      "score": 21.8,
+      "name": "plan-eng-review",
+      "score": 25.5,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "2-build"
     },
     {
       "rank": 42,
-      "name": "hook-factory",
-      "score": 21.6,
+      "name": "product-marketing-context",
+      "score": 25.5,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "1-validate"
     },
     {
       "rank": 43,
-      "name": "agent-factory",
-      "score": 21.3,
+      "name": "test-driven-development",
+      "score": 25.5,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "2-build"
     },
     {
       "rank": 44,
-      "name": "cold-email",
-      "score": 21.3,
+      "name": "writing-plans",
+      "score": 25.5,
       "tier": "C",
-      "phase": "5-acquire"
+      "phase": "2-build"
     },
     {
       "rank": 45,
-      "name": "pdf",
-      "score": 21.3,
+      "name": "cold-email",
+      "score": 25.0,
       "tier": "C",
-      "phase": "8-power-tools"
+      "phase": "5-acquire"
     },
     {
       "rank": 46,
-      "name": "revops",
-      "score": 21.3,
+      "name": "executing-plans",
+      "score": 25.0,
       "tier": "C",
-      "phase": "5-acquire"
+      "phase": "2-build"
     },
     {
       "rank": 47,
-      "name": "sales-enablement",
-      "score": 21.3,
+      "name": "impeccable",
+      "score": 25.0,
       "tier": "C",
-      "phase": "5-acquire"
+      "phase": "2-build"
     },
     {
       "rank": 48,
+      "name": "receiving-code-review",
+      "score": 25.0,
+      "tier": "C",
+      "phase": "2-build"
+    },
+    {
+      "rank": 49,
       "name": "slash-command-factory",
-      "score": 21.3,
+      "score": 25.0,
       "tier": "C",
       "phase": "8-power-tools"
     },
     {
-      "rank": 49,
-      "name": "ab-test-setup",
-      "score": 21.2,
-      "tier": "C",
-      "phase": "6-convert"
-    },
-    {
       "rank": 50,
-      "name": "ad-creative",
-      "score": 21.2,
+      "name": "using-git-worktrees",
+      "score": 25.0,
       "tier": "C",
-      "phase": "5-acquire"
+      "phase": "2-build"
     },
     {
       "rank": 51,
-      "name": "analytics-tracking",
-      "score": 21.2,
+      "name": "agent-factory",
+      "score": 24.7,
       "tier": "C",
-      "phase": "6-convert"
+      "phase": "8-power-tools"
     },
     {
       "rank": 52,
-      "name": "email-sequence",
-      "score": 21.2,
+      "name": "revops",
+      "score": 24.7,
       "tier": "C",
       "phase": "5-acquire"
     },
     {
       "rank": 53,
-      "name": "form-cro",
-      "score": 21.2,
+      "name": "sales-enablement",
+      "score": 24.7,
       "tier": "C",
-      "phase": "6-convert"
+      "phase": "5-acquire"
     },
     {
       "rank": 54,
-      "name": "freeze",
-      "score": 21.2,
-      "tier": "C",
-      "phase": "8-power-tools"
-    },
-    {
-      "rank": 55,
-      "name": "manage-skills",
-      "score": 21.2,
-      "tier": "C",
-      "phase": "8-power-tools"
-    },
-    {
-      "rank": 56,
-      "name": "onboarding-cro",
-      "score": 21.2,
+      "name": "analytics-tracking",
+      "score": 24.4,
       "tier": "C",
       "phase": "6-convert"
     },
     {
+      "rank": 55,
+      "name": "email-sequence",
+      "score": 24.4,
+      "tier": "C",
+      "phase": "5-acquire"
+    },
+    {
+      "rank": 56,
+      "name": "paid-ads",
+      "score": 24.4,
+      "tier": "C",
+      "phase": "5-acquire"
+    },
+    {
       "rank": 57,
-      "name": "page-cro",
-      "score": 21.2,
+      "name": "ab-test-setup",
+      "score": 24.1,
       "tier": "C",
       "phase": "6-convert"
     },
     {
       "rank": 58,
-      "name": "paid-ads",
-      "score": 21.2,
+      "name": "ad-creative",
+      "score": 24.1,
       "tier": "C",
       "phase": "5-acquire"
     },
     {
       "rank": 59,
-      "name": "paywall-upgrade-cro",
-      "score": 21.2,
+      "name": "pricing-strategy",
+      "score": 24.1,
       "tier": "C",
       "phase": "6-convert"
     },
     {
       "rank": 60,
-      "name": "pricing-strategy",
-      "score": 21.2,
-      "tier": "C",
-      "phase": "6-convert"
-    },
-    {
-      "rank": 61,
       "name": "referral-program",
-      "score": 21.2,
+      "score": 24.1,
       "tier": "C",
       "phase": "5-acquire"
     },
     {
+      "rank": 61,
+      "name": "freeze",
+      "score": 23.7,
+      "tier": "C",
+      "phase": "8-power-tools"
+    },
+    {
       "rank": 62,
-      "name": "signup-flow-cro",
-      "score": 21.2,
+      "name": "onboarding-cro",
+      "score": 23.7,
       "tier": "C",
       "phase": "6-convert"
     },
     {
       "rank": 63,
+      "name": "page-cro",
+      "score": 23.7,
+      "tier": "C",
+      "phase": "6-convert"
+    },
+    {
+      "rank": 64,
+      "name": "paywall-upgrade-cro",
+      "score": 23.7,
+      "tier": "C",
+      "phase": "6-convert"
+    },
+    {
+      "rank": 65,
+      "name": "form-cro",
+      "score": 23.4,
+      "tier": "C",
+      "phase": "6-convert"
+    },
+    {
+      "rank": 66,
+      "name": "signup-flow-cro",
+      "score": 23.4,
+      "tier": "C",
+      "phase": "6-convert"
+    },
+    {
+      "rank": 67,
       "name": "unfreeze",
-      "score": 21.2,
+      "score": 23.4,
       "tier": "C",
       "phase": "8-power-tools"
     },
     {
-      "rank": 64,
-      "name": "ai-seo",
-      "score": 19.2,
-      "tier": "D",
-      "phase": "4-get-found"
-    },
-    {
-      "rank": 65,
-      "name": "churn-prevention",
-      "score": 19.2,
-      "tier": "D",
-      "phase": "7-retain"
-    },
-    {
-      "rank": 66,
-      "name": "content-strategy",
-      "score": 19.2,
-      "tier": "D",
-      "phase": "4-get-found"
-    },
-    {
-      "rank": 67,
-      "name": "copy-editing",
-      "score": 19.2,
-      "tier": "D",
-      "phase": "4-get-found"
-    },
-    {
       "rank": 68,
-      "name": "copywriting",
-      "score": 19.2,
-      "tier": "D",
-      "phase": "4-get-found"
+      "name": "manage-skills",
+      "score": 23.1,
+      "tier": "C",
+      "phase": "8-power-tools"
     },
     {
       "rank": 69,
-      "name": "free-tool-strategy",
-      "score": 19.2,
-      "tier": "D",
-      "phase": "4-get-found"
+      "name": "phone-notify",
+      "score": 23.1,
+      "tier": "C",
+      "phase": "8-power-tools"
     },
     {
       "rank": 70,
-      "name": "launch-strategy",
-      "score": 19.2,
-      "tier": "D",
+      "name": "site-architecture",
+      "score": 22.1,
+      "tier": "C",
       "phase": "4-get-found"
     },
     {
       "rank": 71,
-      "name": "lead-magnets",
-      "score": 19.2,
-      "tier": "D",
+      "name": "social-content",
+      "score": 22.1,
+      "tier": "C",
       "phase": "4-get-found"
     },
     {
       "rank": 72,
-      "name": "marketing-ideas",
-      "score": 19.2,
-      "tier": "D",
+      "name": "ai-seo",
+      "score": 21.9,
+      "tier": "C",
       "phase": "4-get-found"
     },
     {
       "rank": 73,
-      "name": "marketing-psychology",
-      "score": 19.2,
-      "tier": "D",
-      "phase": "4-get-found"
+      "name": "churn-prevention",
+      "score": 21.9,
+      "tier": "C",
+      "phase": "7-retain"
     },
     {
       "rank": 74,
-      "name": "popup-cro",
-      "score": 19.2,
-      "tier": "D",
+      "name": "copywriting",
+      "score": 21.9,
+      "tier": "C",
       "phase": "4-get-found"
     },
     {
       "rank": 75,
-      "name": "programmatic-seo",
-      "score": 19.2,
-      "tier": "D",
+      "name": "content-strategy",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found"
     },
     {
       "rank": 76,
-      "name": "schema-markup",
-      "score": 19.2,
-      "tier": "D",
+      "name": "copy-editing",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found"
     },
     {
       "rank": 77,
-      "name": "seo-audit",
-      "score": 19.2,
-      "tier": "D",
+      "name": "free-tool-strategy",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found"
     },
     {
       "rank": 78,
-      "name": "site-architecture",
-      "score": 19.2,
-      "tier": "D",
+      "name": "lead-magnets",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found"
     },
     {
       "rank": 79,
-      "name": "social-content",
-      "score": 19.2,
-      "tier": "D",
+      "name": "marketing-ideas",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found"
+    },
+    {
+      "rank": 80,
+      "name": "programmatic-seo",
+      "score": 21.6,
+      "tier": "C",
+      "phase": "4-get-found"
+    },
+    {
+      "rank": 81,
+      "name": "schema-markup",
+      "score": 21.6,
+      "tier": "C",
+      "phase": "4-get-found"
+    },
+    {
+      "rank": 82,
+      "name": "seo-audit",
+      "score": 21.6,
+      "tier": "C",
+      "phase": "4-get-found"
+    },
+    {
+      "rank": 83,
+      "name": "launch-strategy",
+      "score": 21.3,
+      "tier": "C",
+      "phase": "4-get-found"
+    },
+    {
+      "rank": 84,
+      "name": "marketing-psychology",
+      "score": 21.3,
+      "tier": "C",
+      "phase": "4-get-found"
+    },
+    {
+      "rank": 85,
+      "name": "popup-cro",
+      "score": 21.3,
+      "tier": "C",
+      "phase": "4-get-found"
+    },
+    {
+      "rank": 86,
+      "name": "gstack",
+      "score": 10.9,
+      "tier": "D",
+      "phase": "2-build"
+    },
+    {
+      "rank": 87,
+      "name": "notebooklm",
+      "score": 10.0,
+      "tier": "D",
+      "phase": "8-power-tools"
     }
   ],
   "scenarios": {
@@ -701,6 +758,7 @@
           "problem": "Need production-grade UI, not generic AI-looking output",
           "skills": [
             "frontend-design",
+            "impeccable",
             "design-consultation"
           ]
         },
@@ -1085,6 +1143,71 @@
         }
       }
     },
+    "9-git-testing": {
+      "label": "Git & Testing",
+      "scenarios": {
+        "automate-git-workflow": {
+          "trigger": "I want consistent branch names, commit messages, and PR descriptions",
+          "problem": "Manual git operations are inconsistent; no Conventional Commits or branch naming standards",
+          "skills": [
+            "git-workflow"
+          ]
+        },
+        "write-e2e-tests": {
+          "trigger": "I need E2E tests that simulate real user flows in a browser",
+          "problem": "No end-to-end test coverage; manual testing is slow and unreliable",
+          "skills": [
+            "playwright-e2e",
+            "qa"
+          ]
+        },
+        "run-unit-tests": {
+          "trigger": "I need to run my test suite, understand failures, and generate coverage",
+          "problem": "Test failures are unclear; no coverage baseline; unsure which framework to use",
+          "skills": [
+            "jest-vitest",
+            "test-driven-development"
+          ]
+        },
+        "give-claude-a-browser": {
+          "trigger": "I want Claude to control a browser directly during our conversation",
+          "problem": "Need interactive browser automation without writing test scripts first",
+          "skills": [
+            "playwright-mcp-setup",
+            "browse"
+          ]
+        },
+        "test-mobile-app": {
+          "trigger": "I need to automate testing of my iOS or Android app",
+          "problem": "No automated mobile test coverage; manual device testing is slow",
+          "skills": [
+            "appium-mobile"
+          ]
+        },
+        "load-test-before-launch": {
+          "trigger": "I need to know how my app behaves under traffic before launch",
+          "problem": "No performance baseline; don't know if the app will hold up under load",
+          "skills": [
+            "k6-load-testing",
+            "benchmark"
+          ]
+        },
+        "resolve-merge-conflicts": {
+          "trigger": "I have merge conflicts and need help resolving them correctly",
+          "problem": "Conflicts are confusing; risk of losing work or accepting wrong changes",
+          "skills": [
+            "git-workflow"
+          ]
+        },
+        "clean-up-git-history": {
+          "trigger": "My branch history is messy with WIP commits before I open a PR",
+          "problem": "Giant WIP commits, unclear history, reviewers can't follow the changes",
+          "skills": [
+            "git-workflow"
+          ]
+        }
+      }
+    },
     "8-power-tools": {
       "label": "Power Tools",
       "scenarios": {
@@ -1148,831 +1271,935 @@
             "freeze",
             "unfreeze"
           ]
+        },
+        "notify-when-done": {
+          "trigger": "I want my phone to ping me when Claude finishes a long task",
+          "problem": "Sitting at the computer waiting for Claude to finish; missing completions",
+          "skills": [
+            "phone-notify",
+            "hook-factory"
+          ]
+        },
+        "approve-from-phone": {
+          "trigger": "I want to approve or reject Claude's permission requests from my phone",
+          "problem": "Claude pauses for dangerous commands but I'm not at my desk",
+          "skills": [
+            "phone-notify"
+          ]
+        },
+        "reply-from-phone": {
+          "trigger": "I want to continue a Claude task from my phone after it finishes",
+          "problem": "Task finished while I was away; need to give Claude the next step remotely",
+          "skills": [
+            "phone-notify"
+          ]
         }
       }
     }
   },
   "by_phase": {
-    "2-build": [
+    "3-ship": [
       {
-        "name": "gstack",
+        "name": "browse",
         "score": 100.0,
         "tier": "S"
       },
       {
-        "name": "writing-skills",
-        "score": 23.2,
-        "tier": "C"
-      },
-      {
-        "name": "codex",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "design-consultation",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "executing-plans",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "frontend-design",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "investigate",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "plan-design-review",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "plan-eng-review",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "receiving-code-review",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "subagent-driven-development",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "test-driven-development",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "using-git-worktrees",
-        "score": 23.1,
-        "tier": "C"
-      },
-      {
-        "name": "writing-plans",
-        "score": 23.1,
-        "tier": "C"
-      }
-    ],
-    "3-ship": [
-      {
-        "name": "browse",
-        "score": 68.8,
-        "tier": "A"
-      },
-      {
-        "name": "qa",
-        "score": 25.2,
-        "tier": "C"
-      },
-      {
         "name": "review",
-        "score": 25.2,
+        "score": 29.2,
         "tier": "C"
       },
       {
         "name": "shannon",
-        "score": 25.2,
+        "score": 28.8,
         "tier": "C"
       },
       {
-        "name": "benchmark",
-        "score": 25.0,
-        "tier": "C"
-      },
-      {
-        "name": "canary",
-        "score": 25.0,
+        "name": "qa",
+        "score": 28.3,
         "tier": "C"
       },
       {
         "name": "careful",
-        "score": 25.0,
+        "score": 28.0,
         "tier": "C"
       },
       {
         "name": "design-review",
-        "score": 25.0,
-        "tier": "C"
-      },
-      {
-        "name": "document-release",
-        "score": 25.0,
-        "tier": "C"
-      },
-      {
-        "name": "guard",
-        "score": 25.0,
+        "score": 27.7,
         "tier": "C"
       },
       {
         "name": "land-and-deploy",
-        "score": 25.0,
-        "tier": "C"
-      },
-      {
-        "name": "qa-only",
-        "score": 25.0,
+        "score": 27.7,
         "tier": "C"
       },
       {
         "name": "retro",
-        "score": 25.0,
-        "tier": "C"
-      },
-      {
-        "name": "setup-browser-cookies",
-        "score": 25.0,
-        "tier": "C"
-      },
-      {
-        "name": "setup-deploy",
-        "score": 25.0,
+        "score": 27.7,
         "tier": "C"
       },
       {
         "name": "ship",
-        "score": 25.0,
-        "tier": "C"
-      }
-    ],
-    "1-validate": [
-      {
-        "name": "brainstorming",
-        "score": 23.2,
+        "score": 27.7,
         "tier": "C"
       },
       {
-        "name": "competitor-alternatives",
-        "score": 23.1,
+        "name": "benchmark",
+        "score": 27.5,
         "tier": "C"
       },
       {
-        "name": "office-hours",
-        "score": 23.1,
+        "name": "canary",
+        "score": 27.5,
         "tier": "C"
       },
       {
-        "name": "plan-ceo-review",
-        "score": 23.1,
+        "name": "document-release",
+        "score": 27.5,
         "tier": "C"
       },
       {
-        "name": "product-marketing-context",
-        "score": 23.1,
+        "name": "guard",
+        "score": 27.5,
+        "tier": "C"
+      },
+      {
+        "name": "qa-only",
+        "score": 27.5,
+        "tier": "C"
+      },
+      {
+        "name": "setup-browser-cookies",
+        "score": 27.5,
+        "tier": "C"
+      },
+      {
+        "name": "setup-deploy",
+        "score": 27.5,
         "tier": "C"
       }
     ],
     "8-power-tools": [
       {
         "name": "prompt-factory",
-        "score": 22.6,
-        "tier": "C"
+        "score": 52.1,
+        "tier": "B"
       },
       {
         "name": "docx",
-        "score": 22.3,
-        "tier": "C"
+        "score": 43.8,
+        "tier": "B"
       },
       {
         "name": "pptx",
-        "score": 22.3,
-        "tier": "C"
+        "score": 43.2,
+        "tier": "B"
       },
       {
         "name": "xlsx",
-        "score": 22.1,
-        "tier": "C"
-      },
-      {
-        "name": "notebooklm",
-        "score": 22.0,
-        "tier": "C"
+        "score": 41.5,
+        "tier": "B"
       },
       {
         "name": "valyu-best-practices",
-        "score": 21.8,
+        "score": 38.7,
         "tier": "C"
       },
       {
         "name": "hook-factory",
-        "score": 21.6,
-        "tier": "C"
-      },
-      {
-        "name": "agent-factory",
-        "score": 21.3,
+        "score": 32.9,
         "tier": "C"
       },
       {
         "name": "pdf",
-        "score": 21.3,
+        "score": 26.7,
         "tier": "C"
       },
       {
         "name": "slash-command-factory",
-        "score": 21.3,
+        "score": 25.0,
+        "tier": "C"
+      },
+      {
+        "name": "agent-factory",
+        "score": 24.7,
         "tier": "C"
       },
       {
         "name": "freeze",
-        "score": 21.2,
-        "tier": "C"
-      },
-      {
-        "name": "manage-skills",
-        "score": 21.2,
+        "score": 23.7,
         "tier": "C"
       },
       {
         "name": "unfreeze",
-        "score": 21.2,
+        "score": 23.4,
+        "tier": "C"
+      },
+      {
+        "name": "manage-skills",
+        "score": 23.1,
+        "tier": "C"
+      },
+      {
+        "name": "phone-notify",
+        "score": 23.1,
+        "tier": "C"
+      },
+      {
+        "name": "notebooklm",
+        "score": 10.0,
+        "tier": "D"
+      }
+    ],
+    "1-validate": [
+      {
+        "name": "brainstorming",
+        "score": 27.7,
+        "tier": "C"
+      },
+      {
+        "name": "competitor-alternatives",
+        "score": 26.2,
+        "tier": "C"
+      },
+      {
+        "name": "office-hours",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "plan-ceo-review",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "product-marketing-context",
+        "score": 25.5,
+        "tier": "C"
+      }
+    ],
+    "2-build": [
+      {
+        "name": "writing-skills",
+        "score": 27.3,
+        "tier": "C"
+      },
+      {
+        "name": "subagent-driven-development",
+        "score": 26.2,
+        "tier": "C"
+      },
+      {
+        "name": "codex",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "design-consultation",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "frontend-design",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "investigate",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "plan-design-review",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "plan-eng-review",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "test-driven-development",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "writing-plans",
+        "score": 25.5,
+        "tier": "C"
+      },
+      {
+        "name": "executing-plans",
+        "score": 25.0,
+        "tier": "C"
+      },
+      {
+        "name": "impeccable",
+        "score": 25.0,
+        "tier": "C"
+      },
+      {
+        "name": "receiving-code-review",
+        "score": 25.0,
+        "tier": "C"
+      },
+      {
+        "name": "using-git-worktrees",
+        "score": 25.0,
+        "tier": "C"
+      },
+      {
+        "name": "gstack",
+        "score": 10.9,
+        "tier": "D"
+      }
+    ],
+    "9-git-testing": [
+      {
+        "name": "appium-mobile",
+        "score": 27.2,
+        "tier": "C"
+      },
+      {
+        "name": "git-workflow",
+        "score": 27.2,
+        "tier": "C"
+      },
+      {
+        "name": "jest-vitest",
+        "score": 27.2,
+        "tier": "C"
+      },
+      {
+        "name": "k6-load-testing",
+        "score": 27.2,
+        "tier": "C"
+      },
+      {
+        "name": "playwright-e2e",
+        "score": 27.2,
+        "tier": "C"
+      },
+      {
+        "name": "playwright-mcp-setup",
+        "score": 27.2,
         "tier": "C"
       }
     ],
     "5-acquire": [
       {
         "name": "cold-email",
-        "score": 21.3,
+        "score": 25.0,
         "tier": "C"
       },
       {
         "name": "revops",
-        "score": 21.3,
+        "score": 24.7,
         "tier": "C"
       },
       {
         "name": "sales-enablement",
-        "score": 21.3,
-        "tier": "C"
-      },
-      {
-        "name": "ad-creative",
-        "score": 21.2,
+        "score": 24.7,
         "tier": "C"
       },
       {
         "name": "email-sequence",
-        "score": 21.2,
+        "score": 24.4,
         "tier": "C"
       },
       {
         "name": "paid-ads",
-        "score": 21.2,
+        "score": 24.4,
+        "tier": "C"
+      },
+      {
+        "name": "ad-creative",
+        "score": 24.1,
         "tier": "C"
       },
       {
         "name": "referral-program",
-        "score": 21.2,
+        "score": 24.1,
         "tier": "C"
       }
     ],
     "6-convert": [
       {
-        "name": "ab-test-setup",
-        "score": 21.2,
-        "tier": "C"
-      },
-      {
         "name": "analytics-tracking",
-        "score": 21.2,
+        "score": 24.4,
         "tier": "C"
       },
       {
-        "name": "form-cro",
-        "score": 21.2,
-        "tier": "C"
-      },
-      {
-        "name": "onboarding-cro",
-        "score": 21.2,
-        "tier": "C"
-      },
-      {
-        "name": "page-cro",
-        "score": 21.2,
-        "tier": "C"
-      },
-      {
-        "name": "paywall-upgrade-cro",
-        "score": 21.2,
+        "name": "ab-test-setup",
+        "score": 24.1,
         "tier": "C"
       },
       {
         "name": "pricing-strategy",
-        "score": 21.2,
+        "score": 24.1,
+        "tier": "C"
+      },
+      {
+        "name": "onboarding-cro",
+        "score": 23.7,
+        "tier": "C"
+      },
+      {
+        "name": "page-cro",
+        "score": 23.7,
+        "tier": "C"
+      },
+      {
+        "name": "paywall-upgrade-cro",
+        "score": 23.7,
+        "tier": "C"
+      },
+      {
+        "name": "form-cro",
+        "score": 23.4,
         "tier": "C"
       },
       {
         "name": "signup-flow-cro",
-        "score": 21.2,
+        "score": 23.4,
         "tier": "C"
       }
     ],
     "4-get-found": [
       {
-        "name": "ai-seo",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "content-strategy",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "copy-editing",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "copywriting",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "free-tool-strategy",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "launch-strategy",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "lead-magnets",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "marketing-ideas",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "marketing-psychology",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "popup-cro",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "programmatic-seo",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "schema-markup",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
-        "name": "seo-audit",
-        "score": 19.2,
-        "tier": "D"
-      },
-      {
         "name": "site-architecture",
-        "score": 19.2,
-        "tier": "D"
+        "score": 22.1,
+        "tier": "C"
       },
       {
         "name": "social-content",
-        "score": 19.2,
-        "tier": "D"
+        "score": 22.1,
+        "tier": "C"
+      },
+      {
+        "name": "ai-seo",
+        "score": 21.9,
+        "tier": "C"
+      },
+      {
+        "name": "copywriting",
+        "score": 21.9,
+        "tier": "C"
+      },
+      {
+        "name": "content-strategy",
+        "score": 21.6,
+        "tier": "C"
+      },
+      {
+        "name": "copy-editing",
+        "score": 21.6,
+        "tier": "C"
+      },
+      {
+        "name": "free-tool-strategy",
+        "score": 21.6,
+        "tier": "C"
+      },
+      {
+        "name": "lead-magnets",
+        "score": 21.6,
+        "tier": "C"
+      },
+      {
+        "name": "marketing-ideas",
+        "score": 21.6,
+        "tier": "C"
+      },
+      {
+        "name": "programmatic-seo",
+        "score": 21.6,
+        "tier": "C"
+      },
+      {
+        "name": "schema-markup",
+        "score": 21.6,
+        "tier": "C"
+      },
+      {
+        "name": "seo-audit",
+        "score": 21.6,
+        "tier": "C"
+      },
+      {
+        "name": "launch-strategy",
+        "score": 21.3,
+        "tier": "C"
+      },
+      {
+        "name": "marketing-psychology",
+        "score": 21.3,
+        "tier": "C"
+      },
+      {
+        "name": "popup-cro",
+        "score": 21.3,
+        "tier": "C"
       }
     ],
     "7-retain": [
       {
         "name": "churn-prevention",
-        "score": 19.2,
-        "tier": "D"
+        "score": 21.9,
+        "tier": "C"
       }
     ]
   },
   "by_tier": {
     "S": [
       {
-        "name": "gstack",
-        "score": 100.0,
-        "phase": "2-build"
-      }
-    ],
-    "A": [
-      {
         "name": "browse",
-        "score": 68.8,
+        "score": 100.0,
         "phase": "3-ship"
       }
     ],
-    "C": [
-      {
-        "name": "qa",
-        "score": 25.2,
-        "phase": "3-ship"
-      },
-      {
-        "name": "review",
-        "score": 25.2,
-        "phase": "3-ship"
-      },
-      {
-        "name": "shannon",
-        "score": 25.2,
-        "phase": "3-ship"
-      },
-      {
-        "name": "benchmark",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "canary",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "careful",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "design-review",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "document-release",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "guard",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "land-and-deploy",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "qa-only",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "retro",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "setup-browser-cookies",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "setup-deploy",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "ship",
-        "score": 25.0,
-        "phase": "3-ship"
-      },
-      {
-        "name": "brainstorming",
-        "score": 23.2,
-        "phase": "1-validate"
-      },
-      {
-        "name": "writing-skills",
-        "score": 23.2,
-        "phase": "2-build"
-      },
-      {
-        "name": "codex",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "competitor-alternatives",
-        "score": 23.1,
-        "phase": "1-validate"
-      },
-      {
-        "name": "design-consultation",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "executing-plans",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "frontend-design",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "investigate",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "office-hours",
-        "score": 23.1,
-        "phase": "1-validate"
-      },
-      {
-        "name": "plan-ceo-review",
-        "score": 23.1,
-        "phase": "1-validate"
-      },
-      {
-        "name": "plan-design-review",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "plan-eng-review",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "product-marketing-context",
-        "score": 23.1,
-        "phase": "1-validate"
-      },
-      {
-        "name": "receiving-code-review",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "subagent-driven-development",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "test-driven-development",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "using-git-worktrees",
-        "score": 23.1,
-        "phase": "2-build"
-      },
-      {
-        "name": "writing-plans",
-        "score": 23.1,
-        "phase": "2-build"
-      },
+    "B": [
       {
         "name": "prompt-factory",
-        "score": 22.6,
+        "score": 52.1,
         "phase": "8-power-tools"
       },
       {
         "name": "docx",
-        "score": 22.3,
+        "score": 43.8,
         "phase": "8-power-tools"
       },
       {
         "name": "pptx",
-        "score": 22.3,
+        "score": 43.2,
         "phase": "8-power-tools"
       },
       {
         "name": "xlsx",
-        "score": 22.1,
+        "score": 41.5,
         "phase": "8-power-tools"
-      },
-      {
-        "name": "notebooklm",
-        "score": 22.0,
-        "phase": "8-power-tools"
-      },
+      }
+    ],
+    "C": [
       {
         "name": "valyu-best-practices",
-        "score": 21.8,
+        "score": 38.7,
         "phase": "8-power-tools"
       },
       {
         "name": "hook-factory",
-        "score": 21.6,
+        "score": 32.9,
         "phase": "8-power-tools"
       },
       {
-        "name": "agent-factory",
-        "score": 21.3,
-        "phase": "8-power-tools"
+        "name": "review",
+        "score": 29.2,
+        "phase": "3-ship"
       },
       {
-        "name": "cold-email",
-        "score": 21.3,
-        "phase": "5-acquire"
+        "name": "shannon",
+        "score": 28.8,
+        "phase": "3-ship"
+      },
+      {
+        "name": "qa",
+        "score": 28.3,
+        "phase": "3-ship"
+      },
+      {
+        "name": "careful",
+        "score": 28.0,
+        "phase": "3-ship"
+      },
+      {
+        "name": "brainstorming",
+        "score": 27.7,
+        "phase": "1-validate"
+      },
+      {
+        "name": "design-review",
+        "score": 27.7,
+        "phase": "3-ship"
+      },
+      {
+        "name": "land-and-deploy",
+        "score": 27.7,
+        "phase": "3-ship"
+      },
+      {
+        "name": "retro",
+        "score": 27.7,
+        "phase": "3-ship"
+      },
+      {
+        "name": "ship",
+        "score": 27.7,
+        "phase": "3-ship"
+      },
+      {
+        "name": "benchmark",
+        "score": 27.5,
+        "phase": "3-ship"
+      },
+      {
+        "name": "canary",
+        "score": 27.5,
+        "phase": "3-ship"
+      },
+      {
+        "name": "document-release",
+        "score": 27.5,
+        "phase": "3-ship"
+      },
+      {
+        "name": "guard",
+        "score": 27.5,
+        "phase": "3-ship"
+      },
+      {
+        "name": "qa-only",
+        "score": 27.5,
+        "phase": "3-ship"
+      },
+      {
+        "name": "setup-browser-cookies",
+        "score": 27.5,
+        "phase": "3-ship"
+      },
+      {
+        "name": "setup-deploy",
+        "score": 27.5,
+        "phase": "3-ship"
+      },
+      {
+        "name": "writing-skills",
+        "score": 27.3,
+        "phase": "2-build"
+      },
+      {
+        "name": "appium-mobile",
+        "score": 27.2,
+        "phase": "9-git-testing"
+      },
+      {
+        "name": "git-workflow",
+        "score": 27.2,
+        "phase": "9-git-testing"
+      },
+      {
+        "name": "jest-vitest",
+        "score": 27.2,
+        "phase": "9-git-testing"
+      },
+      {
+        "name": "k6-load-testing",
+        "score": 27.2,
+        "phase": "9-git-testing"
+      },
+      {
+        "name": "playwright-e2e",
+        "score": 27.2,
+        "phase": "9-git-testing"
+      },
+      {
+        "name": "playwright-mcp-setup",
+        "score": 27.2,
+        "phase": "9-git-testing"
       },
       {
         "name": "pdf",
-        "score": 21.3,
+        "score": 26.7,
+        "phase": "8-power-tools"
+      },
+      {
+        "name": "competitor-alternatives",
+        "score": 26.2,
+        "phase": "1-validate"
+      },
+      {
+        "name": "subagent-driven-development",
+        "score": 26.2,
+        "phase": "2-build"
+      },
+      {
+        "name": "codex",
+        "score": 25.5,
+        "phase": "2-build"
+      },
+      {
+        "name": "design-consultation",
+        "score": 25.5,
+        "phase": "2-build"
+      },
+      {
+        "name": "frontend-design",
+        "score": 25.5,
+        "phase": "2-build"
+      },
+      {
+        "name": "investigate",
+        "score": 25.5,
+        "phase": "2-build"
+      },
+      {
+        "name": "office-hours",
+        "score": 25.5,
+        "phase": "1-validate"
+      },
+      {
+        "name": "plan-ceo-review",
+        "score": 25.5,
+        "phase": "1-validate"
+      },
+      {
+        "name": "plan-design-review",
+        "score": 25.5,
+        "phase": "2-build"
+      },
+      {
+        "name": "plan-eng-review",
+        "score": 25.5,
+        "phase": "2-build"
+      },
+      {
+        "name": "product-marketing-context",
+        "score": 25.5,
+        "phase": "1-validate"
+      },
+      {
+        "name": "test-driven-development",
+        "score": 25.5,
+        "phase": "2-build"
+      },
+      {
+        "name": "writing-plans",
+        "score": 25.5,
+        "phase": "2-build"
+      },
+      {
+        "name": "cold-email",
+        "score": 25.0,
+        "phase": "5-acquire"
+      },
+      {
+        "name": "executing-plans",
+        "score": 25.0,
+        "phase": "2-build"
+      },
+      {
+        "name": "impeccable",
+        "score": 25.0,
+        "phase": "2-build"
+      },
+      {
+        "name": "receiving-code-review",
+        "score": 25.0,
+        "phase": "2-build"
+      },
+      {
+        "name": "slash-command-factory",
+        "score": 25.0,
+        "phase": "8-power-tools"
+      },
+      {
+        "name": "using-git-worktrees",
+        "score": 25.0,
+        "phase": "2-build"
+      },
+      {
+        "name": "agent-factory",
+        "score": 24.7,
         "phase": "8-power-tools"
       },
       {
         "name": "revops",
-        "score": 21.3,
+        "score": 24.7,
         "phase": "5-acquire"
       },
       {
         "name": "sales-enablement",
-        "score": 21.3,
-        "phase": "5-acquire"
-      },
-      {
-        "name": "slash-command-factory",
-        "score": 21.3,
-        "phase": "8-power-tools"
-      },
-      {
-        "name": "ab-test-setup",
-        "score": 21.2,
-        "phase": "6-convert"
-      },
-      {
-        "name": "ad-creative",
-        "score": 21.2,
+        "score": 24.7,
         "phase": "5-acquire"
       },
       {
         "name": "analytics-tracking",
-        "score": 21.2,
+        "score": 24.4,
         "phase": "6-convert"
       },
       {
         "name": "email-sequence",
-        "score": 21.2,
+        "score": 24.4,
         "phase": "5-acquire"
-      },
-      {
-        "name": "form-cro",
-        "score": 21.2,
-        "phase": "6-convert"
-      },
-      {
-        "name": "freeze",
-        "score": 21.2,
-        "phase": "8-power-tools"
-      },
-      {
-        "name": "manage-skills",
-        "score": 21.2,
-        "phase": "8-power-tools"
-      },
-      {
-        "name": "onboarding-cro",
-        "score": 21.2,
-        "phase": "6-convert"
-      },
-      {
-        "name": "page-cro",
-        "score": 21.2,
-        "phase": "6-convert"
       },
       {
         "name": "paid-ads",
-        "score": 21.2,
+        "score": 24.4,
         "phase": "5-acquire"
       },
       {
-        "name": "paywall-upgrade-cro",
-        "score": 21.2,
+        "name": "ab-test-setup",
+        "score": 24.1,
         "phase": "6-convert"
       },
       {
+        "name": "ad-creative",
+        "score": 24.1,
+        "phase": "5-acquire"
+      },
+      {
         "name": "pricing-strategy",
-        "score": 21.2,
+        "score": 24.1,
         "phase": "6-convert"
       },
       {
         "name": "referral-program",
-        "score": 21.2,
+        "score": 24.1,
         "phase": "5-acquire"
       },
       {
+        "name": "freeze",
+        "score": 23.7,
+        "phase": "8-power-tools"
+      },
+      {
+        "name": "onboarding-cro",
+        "score": 23.7,
+        "phase": "6-convert"
+      },
+      {
+        "name": "page-cro",
+        "score": 23.7,
+        "phase": "6-convert"
+      },
+      {
+        "name": "paywall-upgrade-cro",
+        "score": 23.7,
+        "phase": "6-convert"
+      },
+      {
+        "name": "form-cro",
+        "score": 23.4,
+        "phase": "6-convert"
+      },
+      {
         "name": "signup-flow-cro",
-        "score": 21.2,
+        "score": 23.4,
         "phase": "6-convert"
       },
       {
         "name": "unfreeze",
-        "score": 21.2,
+        "score": 23.4,
         "phase": "8-power-tools"
-      }
-    ],
-    "D": [
-      {
-        "name": "ai-seo",
-        "score": 19.2,
-        "phase": "4-get-found"
       },
       {
-        "name": "churn-prevention",
-        "score": 19.2,
-        "phase": "7-retain"
+        "name": "manage-skills",
+        "score": 23.1,
+        "phase": "8-power-tools"
       },
       {
-        "name": "content-strategy",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "copy-editing",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "copywriting",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "free-tool-strategy",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "launch-strategy",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "lead-magnets",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "marketing-ideas",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "marketing-psychology",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "popup-cro",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "programmatic-seo",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "schema-markup",
-        "score": 19.2,
-        "phase": "4-get-found"
-      },
-      {
-        "name": "seo-audit",
-        "score": 19.2,
-        "phase": "4-get-found"
+        "name": "phone-notify",
+        "score": 23.1,
+        "phase": "8-power-tools"
       },
       {
         "name": "site-architecture",
-        "score": 19.2,
+        "score": 22.1,
         "phase": "4-get-found"
       },
       {
         "name": "social-content",
-        "score": 19.2,
+        "score": 22.1,
         "phase": "4-get-found"
+      },
+      {
+        "name": "ai-seo",
+        "score": 21.9,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "churn-prevention",
+        "score": 21.9,
+        "phase": "7-retain"
+      },
+      {
+        "name": "copywriting",
+        "score": 21.9,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "content-strategy",
+        "score": 21.6,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "copy-editing",
+        "score": 21.6,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "free-tool-strategy",
+        "score": 21.6,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "lead-magnets",
+        "score": 21.6,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "marketing-ideas",
+        "score": 21.6,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "programmatic-seo",
+        "score": 21.6,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "schema-markup",
+        "score": 21.6,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "seo-audit",
+        "score": 21.6,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "launch-strategy",
+        "score": 21.3,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "marketing-psychology",
+        "score": 21.3,
+        "phase": "4-get-found"
+      },
+      {
+        "name": "popup-cro",
+        "score": 21.3,
+        "phase": "4-get-found"
+      }
+    ],
+    "D": [
+      {
+        "name": "gstack",
+        "score": 10.9,
+        "phase": "2-build"
+      },
+      {
+        "name": "notebooklm",
+        "score": 10.0,
+        "phase": "8-power-tools"
       }
     ]
   },
   "skills": {
     "ab-test-setup": {
-      "score": 21.2,
+      "score": 24.1,
       "tier": "C",
       "phase": "6-convert",
       "all_phases": [
@@ -1980,17 +2207,17 @@
       ],
       "description": "When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions \"A/B...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.6
       }
     },
     "ad-creative": {
-      "score": 21.2,
+      "score": 24.1,
       "tier": "C",
       "phase": "5-acquire",
       "all_phases": [
@@ -1998,17 +2225,17 @@
       ],
       "description": "When the user wants to generate, iterate, or scale ad creative \u2014 headlines, descriptions, primary text, or full ad...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.6
       }
     },
     "agent-factory": {
-      "score": 21.3,
+      "score": 24.7,
       "tier": "C",
       "phase": "8-power-tools",
       "all_phases": [
@@ -2016,35 +2243,35 @@
       ],
       "description": "Claude Code agent generation system that creates custom agents and sub-agents with enhanced YAML frontmatter, tool...",
       "signals": {
-        "depth": 0.1,
+        "depth": 1.1,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.3
+        "raw_score": 15.0
       }
     },
     "ai-seo": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.9,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers....",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.3
       }
     },
     "analytics-tracking": {
-      "score": 21.2,
+      "score": 24.4,
       "tier": "C",
       "phase": "6-convert",
       "all_phases": [
@@ -2052,17 +2279,35 @@
       ],
       "description": "When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.9,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.8
+      }
+    },
+    "appium-mobile": {
+      "score": 27.2,
+      "tier": "C",
+      "phase": "9-git-testing",
+      "all_phases": [
+        "9-git-testing"
+      ],
+      "description": "Test iOS and Android apps using Appium MCP. Use when you need to automate mobile app testing, write tests using natural...",
+      "signals": {
+        "depth": 0.2,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.3,
+        "raw_score": 16.5
       }
     },
     "benchmark": {
-      "score": 25.0,
+      "score": 27.5,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -2070,17 +2315,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.7
       }
     },
     "brainstorming": {
-      "score": 23.2,
+      "score": 27.7,
       "tier": "C",
       "phase": "1-validate",
       "all_phases": [
@@ -2088,35 +2333,35 @@
       ],
       "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying...",
       "signals": {
-        "depth": 0.1,
+        "depth": 1.5,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.5
+        "raw_score": 16.8
       }
     },
     "browse": {
-      "score": 68.8,
-      "tier": "A",
+      "score": 100.0,
+      "tier": "S",
       "phase": "3-ship",
       "all_phases": [
         "3-ship"
       ],
       "description": "|",
       "signals": {
-        "depth": 21.0,
+        "depth": 34.2,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 42.9
+        "raw_score": 60.7
       }
     },
     "canary": {
-      "score": 25.0,
+      "score": 27.5,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -2124,17 +2369,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.7
       }
     },
     "careful": {
-      "score": 25.0,
+      "score": 28.0,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -2142,35 +2387,35 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 17.0
       }
     },
     "churn-prevention": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.9,
+      "tier": "C",
       "phase": "7-retain",
       "all_phases": [
         "7-retain"
       ],
       "description": "When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.3
       }
     },
     "codex": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -2178,17 +2423,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
       }
     },
     "cold-email": {
-      "score": 21.3,
+      "score": 25.0,
       "tier": "C",
       "phase": "5-acquire",
       "all_phases": [
@@ -2196,17 +2441,17 @@
       ],
       "description": "Write B2B cold emails and follow-up sequences that get replies. Use when the user wants to write cold outreach emails,...",
       "signals": {
-        "depth": 0.1,
+        "depth": 1.3,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.3
+        "raw_score": 15.2
       }
     },
     "competitor-alternatives": {
-      "score": 23.1,
+      "score": 26.2,
       "tier": "C",
       "phase": "1-validate",
       "all_phases": [
@@ -2215,71 +2460,71 @@
       ],
       "description": "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.9
       }
     },
     "content-strategy": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.1
       }
     },
     "copy-editing": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.1
       }
     },
     "copywriting": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.9,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to write, rewrite, or improve marketing copy for any page \u2014 including homepage, landing pages,...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.3
       }
     },
     "design-consultation": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -2287,17 +2532,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
       }
     },
     "design-review": {
-      "score": 25.0,
+      "score": 27.7,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -2305,17 +2550,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.8
       }
     },
     "document-release": {
-      "score": 25.0,
+      "score": 27.5,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -2323,35 +2568,35 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.7
       }
     },
     "docx": {
-      "score": 22.3,
-      "tier": "C",
+      "score": 43.8,
+      "tier": "B",
       "phase": "8-power-tools",
       "all_phases": [
         "8-power-tools"
       ],
       "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers...",
       "signals": {
-        "depth": 0.6,
+        "depth": 11.7,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.9
+        "raw_score": 26.6
       }
     },
     "email-sequence": {
-      "score": 21.2,
+      "score": 24.4,
       "tier": "C",
       "phase": "5-acquire",
       "all_phases": [
@@ -2360,17 +2605,17 @@
       ],
       "description": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.9,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.8
       }
     },
     "executing-plans": {
-      "score": 23.1,
+      "score": 25.0,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -2378,17 +2623,17 @@
       ],
       "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.2,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.2
       }
     },
     "form-cro": {
-      "score": 21.2,
+      "score": 23.4,
       "tier": "C",
       "phase": "6-convert",
       "all_phases": [
@@ -2396,35 +2641,35 @@
       ],
       "description": "When the user wants to optimize any form that is NOT signup/registration \u2014 including lead capture forms, contact forms,...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.2
       }
     },
     "free-tool-strategy": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to plan, evaluate, or build a free tool for marketing purposes \u2014 lead generation, SEO value, or...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.1
       }
     },
     "freeze": {
-      "score": 21.2,
+      "score": 23.7,
       "tier": "C",
       "phase": "8-power-tools",
       "all_phases": [
@@ -2432,17 +2677,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.4
       }
     },
     "frontend-design": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -2450,35 +2695,53 @@
       ],
       "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
+      }
+    },
+    "git-workflow": {
+      "score": 27.2,
+      "tier": "C",
+      "phase": "9-git-testing",
+      "all_phases": [
+        "9-git-testing"
+      ],
+      "description": "Automate git branch creation, commit message generation, and PR workflows using Conventional Commits. Use when creating...",
+      "signals": {
+        "depth": 0.2,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.3,
+        "raw_score": 16.5
       }
     },
     "gstack": {
-      "score": 100.0,
-      "tier": "S",
+      "score": 10.9,
+      "tier": "D",
       "phase": "2-build",
       "all_phases": [
         "2-build"
       ],
-      "description": "|",
+      "description": "",
       "signals": {
-        "depth": 40.0,
+        "depth": 0.0,
         "mentions": 0,
         "mention_score": 0,
-        "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "desc_quality": 3,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 62.4
+        "raw_score": 6.6
       }
     },
     "guard": {
-      "score": 25.0,
+      "score": 27.5,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -2486,17 +2749,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.7
       }
     },
     "hook-factory": {
-      "score": 21.6,
+      "score": 32.9,
       "tier": "C",
       "phase": "8-power-tools",
       "all_phases": [
@@ -2504,17 +2767,35 @@
       ],
       "description": "Generate production-ready Claude Code hooks with interactive Q&A, automated installation, and enhanced validation....",
       "signals": {
+        "depth": 5.7,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.1,
+        "raw_score": 20.0
+      }
+    },
+    "impeccable": {
+      "score": 25.0,
+      "tier": "C",
+      "phase": "2-build",
+      "all_phases": [
+        "2-build"
+      ],
+      "description": "Production-grade design system for AI-assisted frontend development. Comprehensive typography, color (OKLCH), layout,...",
+      "signals": {
         "depth": 0.2,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
-        "category_weight": 1.1,
-        "raw_score": 13.5
+        "repo_bonus": 2.5,
+        "category_weight": 1.2,
+        "raw_score": 15.2
       }
     },
     "investigate": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -2522,17 +2803,53 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
+      }
+    },
+    "jest-vitest": {
+      "score": 27.2,
+      "tier": "C",
+      "phase": "9-git-testing",
+      "all_phases": [
+        "9-git-testing"
+      ],
+      "description": "Run, debug, and generate unit and integration tests using Jest or Vitest. Use when you need to run a test suite and...",
+      "signals": {
+        "depth": 0.2,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.3,
+        "raw_score": 16.5
+      }
+    },
+    "k6-load-testing": {
+      "score": 27.2,
+      "tier": "C",
+      "phase": "9-git-testing",
+      "all_phases": [
+        "9-git-testing"
+      ],
+      "description": "Load test APIs and web apps with k6 to find performance bottlenecks before launch. Use when you need to know how your...",
+      "signals": {
+        "depth": 0.2,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.3,
+        "raw_score": 16.5
       }
     },
     "land-and-deploy": {
-      "score": 25.0,
+      "score": 27.7,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -2540,53 +2857,53 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.8
       }
     },
     "launch-strategy": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.3,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 12.9
       }
     },
     "lead-magnets": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. Also use when the...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.1
       }
     },
     "manage-skills": {
-      "score": 21.2,
+      "score": 23.1,
       "tier": "C",
       "phase": "8-power-tools",
       "all_phases": [
@@ -2594,71 +2911,71 @@
       ],
       "description": "Install, update, list, or remove Claude Code skills from the amazing_cc_skills collection. Use when the user mentions...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.2,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.0
       }
     },
     "marketing-ideas": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.1
       }
     },
     "marketing-psychology": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.3,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when...",
       "signals": {
-        "depth": 0.0,
-        "mentions": 0,
-        "mention_score": 0,
-        "desc_quality": 10,
-        "repo_bonus": 2.0,
-        "category_weight": 1.0,
-        "raw_score": 12.0
-      }
-    },
-    "notebooklm": {
-      "score": 22.0,
-      "tier": "C",
-      "phase": "8-power-tools",
-      "all_phases": [
-        "8-power-tools"
-      ],
-      "description": "Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed...",
-      "signals": {
         "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
+        "category_weight": 1.0,
+        "raw_score": 12.9
+      }
+    },
+    "notebooklm": {
+      "score": 10.0,
+      "tier": "D",
+      "phase": "8-power-tools",
+      "all_phases": [
+        "8-power-tools"
+      ],
+      "description": "",
+      "signals": {
+        "depth": 0.0,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 3,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.7
+        "raw_score": 6.1
       }
     },
     "office-hours": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "1-validate",
       "all_phases": [
@@ -2666,17 +2983,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
       }
     },
     "onboarding-cro": {
-      "score": 21.2,
+      "score": 23.7,
       "tier": "C",
       "phase": "6-convert",
       "all_phases": [
@@ -2684,17 +3001,17 @@
       ],
       "description": "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.4
       }
     },
     "page-cro": {
-      "score": 21.2,
+      "score": 23.7,
       "tier": "C",
       "phase": "6-convert",
       "all_phases": [
@@ -2702,17 +3019,17 @@
       ],
       "description": "When the user wants to optimize, improve, or increase conversions on any marketing page \u2014 including homepage, landing...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.4
       }
     },
     "paid-ads": {
-      "score": 21.2,
+      "score": 24.4,
       "tier": "C",
       "phase": "5-acquire",
       "all_phases": [
@@ -2720,17 +3037,17 @@
       ],
       "description": "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X,...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.9,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.8
       }
     },
     "paywall-upgrade-cro": {
-      "score": 21.2,
+      "score": 23.7,
       "tier": "C",
       "phase": "6-convert",
       "all_phases": [
@@ -2738,17 +3055,17 @@
       ],
       "description": "When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.4
       }
     },
     "pdf": {
-      "score": 21.3,
+      "score": 26.7,
       "tier": "C",
       "phase": "8-power-tools",
       "all_phases": [
@@ -2756,17 +3073,35 @@
       ],
       "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables...",
       "signals": {
-        "depth": 0.1,
+        "depth": 2.3,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.3
+        "raw_score": 16.2
+      }
+    },
+    "phone-notify": {
+      "score": 23.1,
+      "tier": "C",
+      "phase": "8-power-tools",
+      "all_phases": [
+        "8-power-tools"
+      ],
+      "description": "Send notifications to your phone when Claude finishes a task, with optional bidirectional reply so you can approve next...",
+      "signals": {
+        "depth": 0.2,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.1,
+        "raw_score": 14.0
       }
     },
     "plan-ceo-review": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "1-validate",
       "all_phases": [
@@ -2774,17 +3109,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
       }
     },
     "plan-design-review": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -2792,17 +3127,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
       }
     },
     "plan-eng-review": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -2810,53 +3145,89 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
+      }
+    },
+    "playwright-e2e": {
+      "score": 27.2,
+      "tier": "C",
+      "phase": "9-git-testing",
+      "all_phases": [
+        "9-git-testing"
+      ],
+      "description": "Write, run, and fix Playwright end-to-end tests for web apps. Use when you need to create E2E test suites, test user...",
+      "signals": {
+        "depth": 0.2,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.3,
+        "raw_score": 16.5
+      }
+    },
+    "playwright-mcp-setup": {
+      "score": 27.2,
+      "tier": "C",
+      "phase": "9-git-testing",
+      "all_phases": [
+        "9-git-testing"
+      ],
+      "description": "Configure the Playwright MCP server so Claude can directly control a browser \u2014 navigate pages, click elements, fill...",
+      "signals": {
+        "depth": 0.2,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.3,
+        "raw_score": 16.5
       }
     },
     "popup-cro": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.3,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 12.9
       }
     },
     "pptx": {
-      "score": 22.3,
-      "tier": "C",
+      "score": 43.2,
+      "tier": "B",
       "phase": "8-power-tools",
       "all_phases": [
         "8-power-tools"
       ],
       "description": "Use this skill any time a .pptx file is involved in any way \u2014 as input, output, or both. This includes: creating slide...",
       "signals": {
-        "depth": 0.6,
+        "depth": 11.3,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.9
+        "raw_score": 26.2
       }
     },
     "pricing-strategy": {
-      "score": 21.2,
+      "score": 24.1,
       "tier": "C",
       "phase": "6-convert",
       "all_phases": [
@@ -2865,17 +3236,17 @@
       ],
       "description": "When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.6
       }
     },
     "product-marketing-context": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "1-validate",
       "all_phases": [
@@ -2883,71 +3254,71 @@
       ],
       "description": "When the user wants to create or update their product marketing context document. Also use when the user mentions...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
       }
     },
     "programmatic-seo": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.1
       }
     },
     "prompt-factory": {
-      "score": 22.6,
-      "tier": "C",
+      "score": 52.1,
+      "tier": "B",
       "phase": "8-power-tools",
       "all_phases": [
         "8-power-tools"
       ],
       "description": "World-class prompt powerhouse that generates production-ready mega-prompts for any role, industry, and task through...",
       "signals": {
+        "depth": 16.2,
+        "mentions": 0,
+        "mention_score": 0,
+        "desc_quality": 10,
+        "repo_bonus": 2.5,
+        "category_weight": 1.1,
+        "raw_score": 31.6
+      }
+    },
+    "qa": {
+      "score": 28.3,
+      "tier": "C",
+      "phase": "3-ship",
+      "all_phases": [
+        "3-ship"
+      ],
+      "description": "|",
+      "signals": {
         "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
-        "category_weight": 1.1,
-        "raw_score": 14.1
-      }
-    },
-    "qa": {
-      "score": 25.2,
-      "tier": "C",
-      "phase": "3-ship",
-      "all_phases": [
-        "3-ship"
-      ],
-      "description": "|",
-      "signals": {
-        "depth": 0.0,
-        "mentions": 0,
-        "mention_score": 0,
-        "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.7
+        "raw_score": 17.2
       }
     },
     "qa-only": {
-      "score": 25.0,
+      "score": 27.5,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -2955,17 +3326,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.7
       }
     },
     "receiving-code-review": {
-      "score": 23.1,
+      "score": 25.0,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -2973,17 +3344,17 @@
       ],
       "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.2,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.2
       }
     },
     "referral-program": {
-      "score": 21.2,
+      "score": 24.1,
       "tier": "C",
       "phase": "5-acquire",
       "all_phases": [
@@ -2991,17 +3362,17 @@
       ],
       "description": "When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy....",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.6
       }
     },
     "retro": {
-      "score": 25.0,
+      "score": 27.7,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -3009,17 +3380,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.8
       }
     },
     "review": {
-      "score": 25.2,
+      "score": 29.2,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -3027,17 +3398,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.1,
+        "depth": 1.1,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.7
+        "raw_score": 17.7
       }
     },
     "revops": {
-      "score": 21.3,
+      "score": 24.7,
       "tier": "C",
       "phase": "5-acquire",
       "all_phases": [
@@ -3045,17 +3416,17 @@
       ],
       "description": "When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes....",
       "signals": {
-        "depth": 0.1,
+        "depth": 1.1,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.3
+        "raw_score": 15.0
       }
     },
     "sales-enablement": {
-      "score": 21.3,
+      "score": 24.7,
       "tier": "C",
       "phase": "5-acquire",
       "all_phases": [
@@ -3063,53 +3434,53 @@
       ],
       "description": "When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also...",
       "signals": {
-        "depth": 0.1,
+        "depth": 1.1,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.3
+        "raw_score": 15.0
       }
     },
     "schema-markup": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.1
       }
     },
     "seo-audit": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 21.6,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.6,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.1
       }
     },
     "setup-browser-cookies": {
-      "score": 25.0,
+      "score": 27.5,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -3117,17 +3488,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.7
       }
     },
     "setup-deploy": {
-      "score": 25.0,
+      "score": 27.5,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -3135,17 +3506,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.7
       }
     },
     "shannon": {
-      "score": 25.2,
+      "score": 28.8,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -3153,17 +3524,17 @@
       ],
       "description": "Autonomous AI pentester for web apps and APIs. Run white-box security assessments with Shannon \u2014 analyzes source code,...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.9,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.7
+        "raw_score": 17.5
       }
     },
     "ship": {
-      "score": 25.0,
+      "score": 27.7,
       "tier": "C",
       "phase": "3-ship",
       "all_phases": [
@@ -3171,17 +3542,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.3,
-        "raw_score": 15.6
+        "raw_score": 16.8
       }
     },
     "signup-flow-cro": {
-      "score": 21.2,
+      "score": 23.4,
       "tier": "C",
       "phase": "6-convert",
       "all_phases": [
@@ -3189,35 +3560,35 @@
       ],
       "description": "When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.2
       }
     },
     "site-architecture": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 22.1,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.9,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.4
       }
     },
     "slash-command-factory": {
-      "score": 21.3,
+      "score": 25.0,
       "tier": "C",
       "phase": "8-power-tools",
       "all_phases": [
@@ -3225,35 +3596,35 @@
       ],
       "description": "Generate custom Claude Code slash commands through intelligent 5-7 question flow. Creates powerful commands for...",
       "signals": {
-        "depth": 0.1,
+        "depth": 1.3,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.3
+        "raw_score": 15.2
       }
     },
     "social-content": {
-      "score": 19.2,
-      "tier": "D",
+      "score": 22.1,
+      "tier": "C",
       "phase": "4-get-found",
       "all_phases": [
         "4-get-found"
       ],
       "description": "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram,...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.9,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.0,
-        "raw_score": 12.0
+        "raw_score": 13.4
       }
     },
     "subagent-driven-development": {
-      "score": 23.1,
+      "score": 26.2,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -3261,17 +3632,17 @@
       ],
       "description": "Use when executing implementation plans with independent tasks in the current session",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.8,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.9
       }
     },
     "test-driven-development": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -3279,17 +3650,17 @@
       ],
       "description": "Use when implementing any feature or bugfix, before writing implementation code",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
       }
     },
     "unfreeze": {
-      "score": 21.2,
+      "score": 23.4,
       "tier": "C",
       "phase": "8-power-tools",
       "all_phases": [
@@ -3297,17 +3668,17 @@
       ],
       "description": "|",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.2
+        "raw_score": 14.2
       }
     },
     "using-git-worktrees": {
-      "score": 23.1,
+      "score": 25.0,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -3315,17 +3686,17 @@
       ],
       "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans -...",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.2,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.2
       }
     },
     "valyu-best-practices": {
-      "score": 21.8,
+      "score": 38.7,
       "tier": "C",
       "phase": "8-power-tools",
       "all_phases": [
@@ -3333,17 +3704,17 @@
       ],
       "description": "Complete Valyu API toolkit for AI agents. Use this skill when asked to perform real-time search across web, academic,...",
       "signals": {
-        "depth": 0.4,
+        "depth": 8.9,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.6
+        "raw_score": 23.5
       }
     },
     "writing-plans": {
-      "score": 23.1,
+      "score": 25.5,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -3351,17 +3722,17 @@
       ],
       "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
       "signals": {
-        "depth": 0.0,
+        "depth": 0.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.4
+        "raw_score": 15.5
       }
     },
     "writing-skills": {
-      "score": 23.2,
+      "score": 27.3,
       "tier": "C",
       "phase": "2-build",
       "all_phases": [
@@ -3369,31 +3740,31 @@
       ],
       "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
       "signals": {
-        "depth": 0.1,
+        "depth": 1.3,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.2,
-        "raw_score": 14.5
+        "raw_score": 16.6
       }
     },
     "xlsx": {
-      "score": 22.1,
-      "tier": "C",
+      "score": 41.5,
+      "tier": "B",
       "phase": "8-power-tools",
       "all_phases": [
         "8-power-tools"
       ],
       "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to:...",
       "signals": {
-        "depth": 0.6,
+        "depth": 10.4,
         "mentions": 0,
         "mention_score": 0,
         "desc_quality": 10,
-        "repo_bonus": 2.0,
+        "repo_bonus": 2.5,
         "category_weight": 1.1,
-        "raw_score": 13.8
+        "raw_score": 25.2
       }
     }
   },
